@@ -40,27 +40,6 @@ GIT
       suma (~> 0.5)
       uri
 
-GIT
-  remote: https://github.com/metanorma/metanorma-document.git
-  revision: 60726acf22d35ef2fb87a86214e2bd07f3143f7c
-  branch: main
-  specs:
-    metanorma-document (0.5.15)
-      base64
-      glossarist (~> 2.14)
-      isodoc-i18n (~> 1.5)
-      liquid (>= 5.4)
-      lutaml-model (~> 0.8.164)
-      metanorma-core
-      metanorma-mirror (~> 1.0)
-      mml (~> 2.4)
-      mn-requirements (>= 0.2.1)
-      moxml (~> 0.6)
-      plurimath (~> 0.11.14)
-      pubid (~> 2.0.3)
-      relaton (~> 3.1.1)
-      sts (~> 0.6.15)
-
 GEM
   remote: https://rubygems.org/
   specs:
@@ -488,14 +467,14 @@ GEM
       graphql (>= 1.13.0)
     hana (1.3.7)
     hollaback (0.1.1)
-    html2doc (1.12.0)
-      base64
+    html2doc (1.12.3)
+      base64 (>= 0.1.0)
       htmlentities (~> 4.3.4)
       marcel
       metanorma-utils (>= 1.9.0)
       nokogiri (~> 1.19)
       plane1converter (~> 0.0.1)
-      plurimath (~> 0.11.6)
+      plurimath (~> 0.12.1)
       thread_safe
       uuidtools
       vectory (~> 0.10)
@@ -705,6 +684,21 @@ GEM
       metanorma-utils
       nokogiri (~> 1.19)
       singleton
+    metanorma-document (0.5.28)
+      base64
+      glossarist (~> 2.14)
+      isodoc-i18n (~> 1.5)
+      liquid (>= 5.4)
+      lutaml-model (~> 0.8.164)
+      metanorma-core
+      metanorma-mirror (~> 1.0)
+      mml (~> 2.4)
+      mn-requirements (>= 0.2.1)
+      moxml (~> 0.6)
+      plurimath (~> 0.12.1)
+      pubid (~> 2.0.3)
+      relaton (~> 3.1.1)
+      sts (~> 0.6.15)
     metanorma-gb (1.5.10)
       gb-agencies (~> 0.0.4)
       htmlentities (~> 4.3.4)
@@ -915,6 +909,10 @@ GEM
       lutaml-model (~> 0.8)
       marcel (~> 1.0)
       rexml (~> 3.3)
+    openmath (0.2.1)
+      leptris (~> 1.9)
+      lutaml-model (~> 0.8)
+      moxml (~> 0.6.1)
     ostruct (0.6.3)
     ox (2.14.30)
       bigdecimal (>= 3.0)
@@ -931,14 +929,15 @@ GEM
     parslet (2.0.0)
     plane1converter (0.0.1)
     plist (3.7.2)
-    plurimath (0.11.20)
-      amath (>= 0.2.0, < 0.3)
+    plurimath (0.12.2)
+      amath (>= 0.2.2, < 0.3)
       bigdecimal
       htmlentities
       latexmath (~> 1.0)
       lutaml-model (~> 0.8.155)
       mml (~> 2.4.2)
       omml (~> 0.2.5)
+      openmath (~> 0.2.1)
       ostruct
       ox
       parsanol (~> 1.3, >= 1.3.116)
@@ -1283,7 +1282,7 @@ DEPENDENCIES
   debug
   kaleidl (= 0.1.6)
   metanorma-cli!
-  metanorma-document!
+  metanorma-document (~> 0.5.19)
   metanorma-iho (~> 1.4)
   metanorma-taste (~> 1.1)
   uniword (~> 1.5)
@@ -1383,7 +1382,7 @@ CHECKSUMS
   graphql-client (0.26.0) sha256=190b122707e0aa4937089229799ed4a6980092ef4cb9d8dc6042d07a85459cf1
   hana (1.3.7) sha256=5425db42d651fea08859811c29d20446f16af196308162894db208cac5ce9b0d
   hollaback (0.1.1) sha256=5a0826d92a5785a345b713de611dbf08cdfdaaa2380cb36203393080a3cc94bc
-  html2doc (1.12.0) sha256=81d67233c4db928d9bb6bd7d500777b0857bc6ee0e73ef3e57804bb6faf24936
+  html2doc (1.12.3)
   htmlentities (4.3.4) sha256=125a73c6c9f2d1b62100b7c3c401e3624441b663762afa7fe428476435a673da
   http-cookie (1.1.6) sha256=ba4b82be64de61dc281243dac70e3c382c45142f20268ed9276a3670c93feaa9
   i18n (1.15.2) sha256=00f9eb62412fe593b2a65a97daa75300d37abb8f7202ec748e94b6d46a9dd1b5
@@ -1443,7 +1442,7 @@ CHECKSUMS
   metanorma-cc (2.9.2) sha256=36651d5e6300847fed525829dc3c2557e4ac0748d26fdb00fcd3bd6f2e200b46
   metanorma-cli (1.18.7.pre.20261123)
   metanorma-core (0.2.11) sha256=0e977856122a9fb5f96db17dbe1b299a9090233f24c049367735d4527e0e6240
-  metanorma-document (0.5.15)
+  metanorma-document (0.5.28)
   metanorma-gb (1.5.10) sha256=a374cd96828cd7da4ef44eb827c425a2743b6a8583fcd2988f85d7b644985e1e
   metanorma-generic (3.5.3) sha256=49be0f8771c3f7c0c8fc82eef3d9297d6450db1b8c8f2f8b10be6a29f5ec1d8b
   metanorma-iec (2.9.2) sha256=083d27a5b134538a7b710a56d4c9d69a1ccf8ce805867db9b686ccc88bfaad9c
@@ -1498,6 +1497,7 @@ CHECKSUMS
   ogc-gml (1.2.3) sha256=e19093c8c48c560bdf6e2b9f17099507ac2e1f151664f1d298c9c6d031cc336a
   omml (0.2.12) sha256=481c5641fdc987e9b52ef0cc0f7ec5fb36167cd5dedad8f7ee85493c3ba1b117
   omnizip (0.3.58) sha256=120a0cb474d6bab1d11952248a5ffd35795ab5291b9030d2f8db6db748c7a5d6
+  openmath (0.2.1)
   ostruct (0.6.3) sha256=95a2ed4a4bd1d190784e666b47b2d3f078e4a9efda2fccf18f84ddc6538ed912
   ox (2.14.30) sha256=c6f621ced5212111a84439c8c2ab3926d908d4789d8bfa74bbec2f1beac745c5
   paint (2.3.0) sha256=327d623e4038619d5bd99ae5db07973859cd78400c7f0329eea283cef8e83be5
@@ -1513,7 +1513,7 @@ CHECKSUMS
   parslet (2.0.0) sha256=d45130695d39b43d7e6a91f4d2ec66b388a8d822bae38de9b4de9a5fbde1f606
   plane1converter (0.0.1) sha256=86c5dd19ba46c013c0e1780499657702a21d75e05611275714db2dc3773703a9
   plist (3.7.2) sha256=d37a4527cc1116064393df4b40e1dbbc94c65fa9ca2eec52edf9a13616718a42
-  plurimath (0.11.20) sha256=75cae4ed52e42cfda3d38a4e2d36cf4635ee5d443c26c223453f24a0c46b5c42
+  plurimath (0.12.2)
   png_conform (0.1.7) sha256=17a3d9498de313e5af685b8539e1617608d7fadc6c9b36f7b63c05df93a63f01
   postscript (0.2.2) sha256=a22fc49f727f501c0a799e5d098c036daeaf0447ccaa2cd67be0c7d037c81aca
   postsvg (0.3.1) sha256=303550c9e8d0cff1c522c22d09fc534158f5247e946c70b1ddcf2ea0e6a95446
