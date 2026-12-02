@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
-# LADL corpus parity v2: the engine's labels over the parsed
+# Kaleidl corpus parity v2: the engine's labels over the parsed
 # presentation XML vs the DEPOSITED IALA published PDF (ground truth).
 #
 # The new pipeline's presentation XML carries no numbering by design —
-# numbering is what LADL supplies — so the comparison target is the
+# numbering is what Kaleidl supplies — so the comparison target is the
 # published document, not the XML.
 #
 # Usage (under the metanorma-document bundle):
