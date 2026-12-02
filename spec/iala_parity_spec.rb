@@ -6,9 +6,10 @@ require 'tmpdir'
 
 # Run with `rspec spec/iala_parity_spec.rb` from a Ruby environment with RSpec
 # installed. The examples run the harness in the repository's frozen bundle.
-# IALA_PARITY_PROFILE points to the numbering profile.
-# IALA_PARITY_XML_DIR and IALA_PARITY_PDF_DIR hold the compiled models and
-# deposited PDFs, named by lowercase document ID.
+# By default the corpus uses the local ladl-profiles checkout, compiles
+# presentation XML, and reads the deposited PDFs from reference-docs.
+# IALA_PARITY_PROFILE, IALA_PARITY_XML_DIR and IALA_PARITY_PDF_DIR override
+# those inputs. Override directories use lowercase document IDs.
 RSpec.describe 'IALA Kaleidl parity' do
   let(:root) { File.expand_path('..', __dir__) }
 
@@ -41,6 +42,41 @@ RSpec.describe 'IALA Kaleidl parity' do
     )
   end
 
+  def parity_profile(id, output)
+    return ENV.fetch('IALA_PARITY_PROFILE') if ENV.key?('IALA_PARITY_PROFILE')
+
+    family = id.start_with?('G') ? 'guideline' : 'standard'
+    checkout = File.expand_path('~/metanorma/ladl-profiles')
+    revision = 'e1008d4d562acb30c8949877a37c4e2cb421e3be'
+    file = "iala_#{family}_label_style.lml"
+    contents, stderr, status = Open3.capture3('git', '-C', checkout, 'show', "#{revision}:#{file}")
+    expect(status.success?).to eq(true), "Set IALA_PARITY_PROFILE or provide the pinned profile checkout. #{stderr}"
+    path = File.join(output, file)
+    File.write(path, contents)
+    path
+  end
+
+  def parity_xml(id, output)
+    if ENV.key?('IALA_PARITY_XML_DIR')
+      return File.join(ENV.fetch('IALA_PARITY_XML_DIR'), "#{id.downcase}.presentation.xml")
+    end
+
+    stdout, stderr, status = run_bundle(
+      'exec', 'metanorma', 'compile', '-x', 'xml,presentation',
+      '-o', output, "sources/#{id.downcase}/document.adoc"
+    )
+    expect(status.success?).to eq(true), stdout + stderr
+    File.join(output, 'document.presentation.xml')
+  end
+
+  def parity_pdf(id)
+    return File.join(ENV.fetch('IALA_PARITY_PDF_DIR'), "#{id.downcase}.pdf") if ENV.key?('IALA_PARITY_PDF_DIR')
+
+    paths = Dir.glob(File.join(root, 'reference-docs', '**', "#{id}[ -]*.pdf"))
+    expect(paths.size).to eq(1), "Expected one deposited PDF for #{id}, found #{paths.inspect}"
+    paths.first
+  end
+
   it 'loads the released labeller and the pinned engine from the frozen bundle' do
     stdout, stderr, status = run_bundle('exec', RbConfig.ruby, '-e', <<~RUBY)
       require "metanorma/document"
@@ -60,21 +96,20 @@ RSpec.describe 'IALA Kaleidl parity' do
     'G1199' => [32, 32],
     # A rerun scored 18/27 with metanorma-document 0.5.27 and these inputs:
     # ladl-profiles e1008d4d562acb30c8949877a37c4e2cb421e3be
-    # mn-samples-iala 25776df3ac28642a694e659275dbac1a837eeee8
+    # mn-samples-iala 09d535a1a104e79b009f5f6307463c79ab180ea4
     'G1201' => [24, 27],
     'S1040' => [8, 8],
     'S1050' => [8, 8]
   }.each do |id, (matched, total)|
     it "matches #{matched} of #{total} deposited headings in #{id}" do
-      profile = ENV.fetch('IALA_PARITY_PROFILE')
-      xml = File.join(ENV.fetch('IALA_PARITY_XML_DIR'), "#{id.downcase}.presentation.xml")
-      pdf = File.join(ENV.fetch('IALA_PARITY_PDF_DIR'), "#{id.downcase}.pdf")
-
-      stdout, stderr, status = run_bundle(
-        'exec', RbConfig.ruby, 'bin/iala_parity', profile, xml, pdf
-      )
-      expect(status.exitstatus).to eq(matched == total ? 0 : 1), stderr
-      expect(stdout).to include("PDF headings: #{total}; matched: #{matched}; mismatches: #{total - matched};")
+      Dir.mktmpdir("iala-#{id.downcase}") do |output|
+        stdout, stderr, status = run_bundle(
+          'exec', RbConfig.ruby, 'bin/iala_parity',
+          parity_profile(id, output), parity_xml(id, output), parity_pdf(id)
+        )
+        expect(status.exitstatus).to eq(matched == total ? 0 : 1), stdout + stderr
+        expect(stdout).to include("PDF headings: #{total}; matched: #{matched}; mismatches: #{total - matched};")
+      end
     end
   end
 end
