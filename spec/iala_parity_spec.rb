@@ -2,6 +2,7 @@
 
 require 'open3'
 require 'rbconfig'
+require 'tmpdir'
 
 # Run with `rspec spec/iala_parity_spec.rb` from a Ruby environment with RSpec
 # installed. The examples run the harness in the repository's frozen bundle.
@@ -10,6 +11,28 @@ require 'rbconfig'
 # deposited PDFs, named by lowercase document ID.
 RSpec.describe 'IALA Kaleidl parity' do
   let(:root) { File.expand_path('..', __dir__) }
+
+  it 'builds the G1195 presentation model from source' do
+    Dir.mktmpdir('iala-g1195') do |output|
+      stdout, stderr, status = Open3.capture3(
+        { 'BUNDLE_GEMFILE' => File.join(root, 'Gemfile') },
+        'bundle', 'exec', 'metanorma', 'compile', '-x', 'xml,presentation',
+        '-o', output, 'sources/g1195/document.adoc', chdir: root
+      )
+      expect(status.success?).to eq(true), stdout + stderr
+      expect(File).to exist(File.join(output, 'document.presentation.xml'))
+    end
+  end
+
+  it 'locks a SHA-256 checksum for every RubyGems package' do
+    require 'bundler'
+    lock = Bundler::LockfileParser.new(File.read(File.join(root, 'Gemfile.lock')))
+    checksums = File.read(File.join(root, 'Gemfile.lock')).split(/^CHECKSUMS\n/, 2).last.lines
+    missing = lock.specs.select { |spec| spec.source.instance_of?(Bundler::Source::Rubygems) }.reject do |spec|
+      checksums.any? { |line| line.match?(/\A  #{Regexp.escape(spec.lock_name)} sha256=[a-f0-9]{64}\b/) }
+    end
+    expect(missing.map(&:lock_name)).to be_empty
+  end
 
   def run_bundle(*args)
     Open3.capture3(
