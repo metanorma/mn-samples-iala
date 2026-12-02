@@ -13,6 +13,13 @@ require 'tmpdir'
 RSpec.describe 'IALA Kaleidl parity' do
   let(:root) { File.expand_path('..', __dir__) }
 
+  it 'declares only the approved metanorma-document release constraint' do
+    require 'bundler'
+    definition = Bundler::Definition.build(File.join(root, 'Gemfile'), File.join(root, 'Gemfile.lock'), nil)
+    dependency = definition.dependencies.find { |dep| dep.name == 'metanorma-document' }
+    expect(dependency.requirement).to eq(Gem::Requirement.new('~> 0.5.19'))
+  end
+
   it 'builds the G1195 presentation model from source' do
     Dir.mktmpdir('iala-g1195') do |output|
       stdout, stderr, status = Open3.capture3(

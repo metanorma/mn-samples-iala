@@ -1290,7 +1290,7 @@ DEPENDENCIES
   debug
   kaleidl (= 0.1.6)
   metanorma-cli!
-  metanorma-document (~> 0.5.19, < 0.5.28)
+  metanorma-document (~> 0.5.19)
   metanorma-iho (~> 1.4)
   metanorma-taste (~> 1.1)
   rspec (~> 3.13)
