@@ -58,6 +58,9 @@ RSpec.describe 'IALA Kaleidl parity' do
   {
     'G1195' => [41, 41],
     'G1199' => [32, 32],
+    # A rerun scored 18/27 with metanorma-document 0.5.27 and these inputs:
+    # ladl-profiles e1008d4d562acb30c8949877a37c4e2cb421e3be
+    # mn-samples-iala 25776df3ac28642a694e659275dbac1a837eeee8
     'G1201' => [24, 27],
     'S1040' => [8, 8],
     'S1050' => [8, 8]
