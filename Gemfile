@@ -12,3 +12,5 @@ gem "debug"
 # and require kaleidl when labeling is configured.
 gem "metanorma-document", "~> 0.5.19"
 gem "kaleidl", "0.1.6"
+
+gem "rspec", "~> 3.13", group: :development
