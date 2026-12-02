@@ -3,6 +3,8 @@
 require 'open3'
 require 'rbconfig'
 
+# Run with `rspec spec/iala_parity_spec.rb` from a Ruby environment with RSpec
+# installed. The examples run the harness in the repository's frozen bundle.
 # IALA_PARITY_PROFILE points to the numbering profile.
 # IALA_PARITY_XML_DIR and IALA_PARITY_PDF_DIR hold the compiled models and
 # deposited PDFs, named by lowercase document ID.
