@@ -46,17 +46,17 @@ GEM
       fractor (~> 0.1)
       thor (~> 1.3)
     camertron-eprun (2.0.1)
-    canon (0.3.131)
+    canon (0.3.132)
       diff-lcs
       json
       leptris (~> 1.9.458)
-      moxml (~> 0.6.32)
+      moxml (~> 0.6.34)
       paint
       rainbow
       table_tennis
       thor (~> 1.4)
       unicode-name
-      yeptris (~> 0.6.101)
+      yeptris (~> 0.6.104)
     ceradoc (3.0.5)
       lutaml-model (~> 0.8.0)
       thor (~> 1.0)
@@ -79,16 +79,13 @@ GEM
     connection_pool (3.0.3)
     crass (1.0.9)
     csv (3.3.7)
-    debug (1.11.1)
-      irb (~> 1.10)
-      reline (>= 0.3.8)
-    diff-lcs (1.6.2)
+    diff-lcs (2.1.0)
     domain_name (0.7.20261117)
     down (5.6.3)
       addressable (~> 2.8)
       base64 (~> 0.3)
     drb (2.2.3)
-    ea (0.6.178)
+    ea (0.6.183)
       benchmark (~> 0.5)
       leptris (~> 1.9.455)
       liquid (~> 5.14.0)
@@ -133,12 +130,11 @@ GEM
       fontisan
       leptris (~> 1.9.399)
       libpng (~> 1.6)
-    erb (6.0.7)
     excavate (1.1.1)
       cabriolet (~> 0.2.4)
       omnizip (~> 0.3.11)
       thor (~> 1.0)
-    expressir (2.5.3-aarch64-linux)
+    expressir (2.5.6-aarch64-linux)
       base64 (>= 0.1.0)
       benchmark
       benchmark-ips
@@ -153,7 +149,7 @@ GEM
       table_tennis
       thor (~> 1.0)
       yeptris (~> 0.6.69)
-    expressir (2.5.3-aarch64-linux-musl)
+    expressir (2.5.6-aarch64-linux-musl)
       base64 (>= 0.1.0)
       benchmark
       benchmark-ips
@@ -168,7 +164,7 @@ GEM
       table_tennis
       thor (~> 1.0)
       yeptris (~> 0.6.69)
-    expressir (2.5.3-arm-linux)
+    expressir (2.5.6-arm-linux)
       base64 (>= 0.1.0)
       benchmark
       benchmark-ips
@@ -183,7 +179,7 @@ GEM
       table_tennis
       thor (~> 1.0)
       yeptris (~> 0.6.69)
-    expressir (2.5.3-arm-linux-musl)
+    expressir (2.5.6-arm-linux-musl)
       base64 (>= 0.1.0)
       benchmark
       benchmark-ips
@@ -198,7 +194,7 @@ GEM
       table_tennis
       thor (~> 1.0)
       yeptris (~> 0.6.69)
-    expressir (2.5.3-arm64-darwin)
+    expressir (2.5.6-arm64-darwin)
       base64 (>= 0.1.0)
       benchmark
       benchmark-ips
@@ -213,7 +209,7 @@ GEM
       table_tennis
       thor (~> 1.0)
       yeptris (~> 0.6.69)
-    expressir (2.5.3-x86_64-darwin)
+    expressir (2.5.6-x86_64-darwin)
       base64 (>= 0.1.0)
       benchmark
       benchmark-ips
@@ -228,7 +224,7 @@ GEM
       table_tennis
       thor (~> 1.0)
       yeptris (~> 0.6.69)
-    expressir (2.5.3-x86_64-linux)
+    expressir (2.5.6-x86_64-linux)
       base64 (>= 0.1.0)
       benchmark
       benchmark-ips
@@ -243,7 +239,7 @@ GEM
       table_tennis
       thor (~> 1.0)
       yeptris (~> 0.6.69)
-    expressir (2.5.3-x86_64-linux-musl)
+    expressir (2.5.6-x86_64-linux-musl)
       base64 (>= 0.1.0)
       benchmark
       benchmark-ips
@@ -286,7 +282,7 @@ GEM
     ffi (1.17.4-x86_64-linux-musl)
     fiber-storage (1.0.1)
     fiddle (1.1.8)
-    fontisan (0.4.55-aarch64-linux)
+    fontisan (0.4.56-aarch64-linux)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -295,7 +291,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.55-aarch64-linux-musl)
+    fontisan (0.4.56-aarch64-linux-musl)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -304,7 +300,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.55-arm-linux)
+    fontisan (0.4.56-arm-linux)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -313,7 +309,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.55-arm-linux-musl)
+    fontisan (0.4.56-arm-linux-musl)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -322,7 +318,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.55-arm64-darwin)
+    fontisan (0.4.56-arm64-darwin)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -331,7 +327,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.55-x86_64-darwin)
+    fontisan (0.4.56-x86_64-darwin)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -340,7 +336,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.55-x86_64-linux)
+    fontisan (0.4.56-x86_64-linux)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -349,7 +345,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontisan (0.4.55-x86_64-linux-musl)
+    fontisan (0.4.56-x86_64-linux-musl)
       base64
       bindata (~> 2.5)
       brotli (~> 0.5)
@@ -358,7 +354,7 @@ GEM
       lutaml-model (~> 0.8)
       moxml (~> 0.6)
       thor (~> 1.3)
-    fontist (3.0.44)
+    fontist (3.0.46)
       down (~> 5.0)
       excavate (~> 1.0, >= 1.0.3)
       fontisan (~> 0.4, >= 0.4.48)
@@ -452,15 +448,10 @@ GEM
       thor
     image_size (3.6.0)
     io-console (0.9.5)
-    irb (1.19.0)
-      pp (>= 0.6.0)
-      prism (>= 1.3.0)
-      rdoc (>= 4.0.0)
-      reline (>= 0.4.2)
     iso-639 (0.3.8)
       csv
     iso639 (1.4.0)
-    isodoc (3.7.35)
+    isodoc (3.7.38)
       base64 (>= 0.1.0)
       bigdecimal
       csv
@@ -468,11 +459,11 @@ GEM
       metanorma-utils (~> 2.0)
       mn-requirements (~> 0.5.0)
       mn2pdf (>= 2.13)
-      plurimath (~> 0.12)
+      plurimath (~> 0.12.4)
       pubid (~> 2.0.3)
       relaton (~> 3.1.1)
-      rhoella (~> 0.1)
-      rhoella-cldr (~> 0.1)
+      rhoella (~> 0.3.0)
+      rhoella-cldr (~> 0.2.4)
       roman-numerals
       rouge (~> 5.0)
       sassc-embedded
@@ -505,9 +496,6 @@ GEM
       hana (~> 1.3)
       regexp_parser (~> 2.0)
       simpleidn (~> 0.2)
-    kaleidl (0.1.6)
-      lutaml-model (~> 0.8)
-      rhoella (~> 0.1)
     ladl (0.1.5)
       lutaml-model (~> 0.8)
       rhoella (~> 0.1)
@@ -583,7 +571,7 @@ GEM
       rexml (~> 3.3)
       thor (~> 1.3)
       yeptris (~> 0.6.86)
-    lutaml-model (0.8.198)
+    lutaml-model (0.8.203)
       base64 (>= 0.1.1)
       bigdecimal
       canon
@@ -606,8 +594,8 @@ GEM
       lutaml-model (~> 0.8.159)
       rubyzip (>= 2.3, < 4)
       yeptris (~> 0.6.59)
-    lutaml-uml (1.0.4)
-      lutaml-model (~> 0.8.156)
+    lutaml-uml (1.0.5)
+      lutaml-model (~> 0.8.159)
       rubyzip (~> 3.7)
     marcel (1.2.1)
     matrix (0.4.3)
@@ -625,14 +613,14 @@ GEM
       webrick (~> 1.7)
       webrobots (~> 0.1.2)
     memo_wise (1.13.0)
-    metanorma (2.5.30)
+    metanorma (2.5.35)
       asciidoctor
       camertron-eprun
       concurrent-ruby
       csv
       fontist (~> 3.0)
       htmlentities
-      isodoc (~> 3.5)
+      isodoc (~> 3.7.36)
       marcel
       metanorma-core
       metanorma-plugin-lutaml (~> 0.7.46)
@@ -644,39 +632,39 @@ GEM
       metanorma-generic (~> 3.5.1)
       metanorma-iso (>= 3.4.2)
       plurimath (~> 0.12)
-    metanorma-cc (2.9.5)
+    metanorma-cc (2.9.6)
       metanorma-generic (~> 3.5.1)
-    metanorma-cli (1.18.11)
+    metanorma-cli (1.19.0)
       canon (>= 0.2.12)
       expressir (~> 2.5.0)
       git (>= 3.0)
-      isodoc (~> 3.7.28)
+      isodoc (~> 3.7.37)
       liquid (~> 5.14.0)
       lutaml-model (~> 0.8.176)
-      metanorma (~> 2.5.30)
-      metanorma-bipm (~> 2.9.3)
-      metanorma-cc (~> 2.9.2)
+      metanorma (~> 2.5.34)
+      metanorma-bipm (~> 2.9.6)
+      metanorma-cc (~> 2.9.6)
       metanorma-core (~> 0.2.15)
-      metanorma-document (~> 0.5.19)
-      metanorma-gb (~> 1.5.10)
-      metanorma-generic (~> 3.5.4)
-      metanorma-iec (~> 2.9.2)
-      metanorma-ieee (~> 1.7.3)
-      metanorma-ietf (~> 3.7.27)
-      metanorma-iho (~> 1.4.11)
-      metanorma-iso (~> 3.5.31)
-      metanorma-itu (~> 2.9.4)
-      metanorma-jis (~> 1.2.4)
-      metanorma-m3aawg (~> 2.2.7)
-      metanorma-ogc (~> 2.10.2)
-      metanorma-oiml (>= 0.1.0)
-      metanorma-plateau (~> 1.3.4)
-      metanorma-plugin-lutaml (~> 0.7.80)
-      metanorma-release (~> 0.2.27)
-      metanorma-ribose (~> 2.9.2)
-      metanorma-standoc (~> 3.5.23)
-      metanorma-taste (~> 1.1.26)
-      metanorma-un (~> 0.12.21)
+      metanorma-document (~> 0.5.29)
+      metanorma-gb (~> 1.5.16)
+      metanorma-generic (~> 3.5.5)
+      metanorma-iec (~> 2.9.8)
+      metanorma-ieee (~> 1.7.6)
+      metanorma-ietf (~> 3.7.28)
+      metanorma-iho (~> 1.4.14)
+      metanorma-iso (~> 3.5.49)
+      metanorma-itu (~> 2.9.10)
+      metanorma-jis (~> 1.2.10)
+      metanorma-m3aawg (~> 2.2.10)
+      metanorma-ogc (~> 2.10.4)
+      metanorma-oiml (~> 0.1.9)
+      metanorma-plateau (~> 1.3.10)
+      metanorma-plugin-lutaml (~> 0.7.97)
+      metanorma-release (~> 0.2.28)
+      metanorma-ribose (~> 2.9.4)
+      metanorma-standoc (~> 3.5.42)
+      metanorma-taste (~> 1.1.32)
+      metanorma-un (~> 0.12.26)
       mnconvert (~> 1.89)
       relaton (~> 3.1.18)
       socksify
@@ -710,49 +698,50 @@ GEM
       metanorma-iso (>= 3.4.2)
       rhoella (~> 0.1)
       rhoella-cldr (~> 0.1)
-    metanorma-generic (3.5.4)
-      metanorma-standoc (>= 3.5)
-    metanorma-iec (2.9.6)
+    metanorma-generic (3.5.6)
+      metanorma-standoc (~> 3.5.42)
+    metanorma-iec (2.9.8)
       ladl (~> 0.1)
       metanorma-document (~> 0.5.17)
       metanorma-iso (~> 3.5.32)
+      metanorma-standoc (~> 3.5.42)
       pubid (~> 2.0.3)
-    metanorma-ieee (1.7.5)
+    metanorma-ieee (1.7.7)
       metanorma-iso (>= 3.5.4)
-      metanorma-standoc (>= 3.4.2)
+      metanorma-standoc (~> 3.5.42)
       mnconvert (~> 1.20)
       pubid (~> 2.0.3)
-    metanorma-ietf (3.7.27)
+    metanorma-ietf (3.7.28)
       base64
       isodoc (~> 3.7)
       leptris (~> 1.9)
       metanorma-document
       metanorma-ietf-data
-      metanorma-standoc (>= 3.4.2)
+      metanorma-standoc (~> 3.5.42)
       relaton (~> 3.1.1)
     metanorma-ietf-data (0.2.0)
-    metanorma-iho (1.4.13)
+    metanorma-iho (1.4.14)
       metanorma-generic (~> 3.5.1)
       pubid (~> 2.0, >= 2.0.30)
-    metanorma-iso (3.5.48)
+    metanorma-iso (3.5.50)
       base64
       isodoc (~> 3.7, >= 3.7.21)
       metanorma-document (~> 0.5.21)
-      metanorma-standoc (>= 3.4.2)
+      metanorma-standoc (~> 3.5.42)
       mnconvert (~> 1.14)
       pubid (~> 2.0.3)
       sts (~> 0.6.15)
       tokenizer (~> 0.3.0)
       unitsdb (~> 2.2.14)
       uniword (~> 1.7.6)
-    metanorma-itu (2.9.9)
+    metanorma-itu (2.9.11)
       isodoc (>= 3.7.21)
       metanorma-iso (>= 3.4.2)
-      metanorma-standoc (>= 3.4.2)
+      metanorma-standoc (~> 3.5.42)
       plurimath (~> 0.12)
       pubid (~> 2.0.3)
       tzinfo-data
-    metanorma-jis (1.2.9)
+    metanorma-jis (1.2.10)
       japanese_calendar (~> 0)
       liquid (~> 5.4)
       metanorma-iso (>= 3.4.2)
@@ -767,30 +756,30 @@ GEM
       thread_safe
     metanorma-mirror (1.0.0)
       lutaml-model (~> 0.8)
-    metanorma-ogc (2.10.3)
+    metanorma-ogc (2.10.5)
       iso-639
       metanorma-iso (>= 3.4.2)
       metanorma-plugin-openapi (~> 0.1.3)
-      metanorma-standoc (>= 3.4.2)
-    metanorma-oiml (0.1.8)
+      metanorma-standoc (~> 3.5.42)
+    metanorma-oiml (0.1.10)
       liquid (>= 5.0)
       lutaml-model (~> 0.8.0)
       metanorma-document (~> 0.5.17)
       metanorma-iso (~> 3.5.33)
-      metanorma-standoc (>= 3.4.2)
+      metanorma-standoc (~> 3.5.42)
       mml (~> 2.3)
       moxml (~> 0.6.0)
       sts (>= 0.5.6)
       thor (>= 1.2)
-    metanorma-plateau (1.3.9)
+    metanorma-plateau (1.3.10)
       metanorma-jis (>= 1.1.6)
-    metanorma-plugin-glossarist (0.5.12)
+    metanorma-plugin-glossarist (0.5.13)
       asciidoctor
       glossarist (~> 2.14)
       liquid (~> 5)
       metanorma-utils
       pubid (~> 2.0)
-    metanorma-plugin-lutaml (0.7.97)
+    metanorma-plugin-lutaml (0.7.98)
       asciidoctor
       ceradoc (~> 3.0.1)
       ceradoc-adoc (~> 2.0.38)
@@ -816,9 +805,9 @@ GEM
     metanorma-release (0.2.28)
       relaton (~> 3.1.1)
       thor (~> 1.0)
-    metanorma-ribose (2.9.3)
+    metanorma-ribose (2.9.4)
       metanorma-generic (~> 3.5.1)
-    metanorma-standoc (3.5.40)
+    metanorma-standoc (3.5.43)
       addressable (~> 2.8)
       asciidoctor (~> 2.0.0)
       base64
@@ -841,16 +830,16 @@ GEM
       svg_conform (~> 0.2.7)
       uri
       vectory (~> 0.13, >= 0.13.2)
-    metanorma-taste (1.1.31)
+    metanorma-taste (1.1.32)
       lutaml-model (~> 0.8.156)
-    metanorma-un (0.12.26)
+    metanorma-un (0.12.27)
       iso-639
       lutaml-model (~> 0.8.196)
-      metanorma-standoc (~> 3.5.7)
+      metanorma-standoc (~> 3.5.42)
       rhoella (~> 0.1)
       rhoella-cldr (~> 0.1)
       roman-numerals
-    metanorma-utils (2.0.16)
+    metanorma-utils (2.0.17)
       asciidoctor (>= 2)
       concurrent-ruby
       csv
@@ -863,7 +852,7 @@ GEM
     mime-types (3.7.1)
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
-    mime-types-data (3.2026.1129)
+    mime-types-data (3.2026.1202)
     mini_portile2 (2.8.9)
     minitest (6.1.0)
       drb (~> 2.0)
@@ -871,15 +860,15 @@ GEM
     mml (2.4.10)
       lutaml-model (~> 0.8.155)
       moxml (~> 0.6.1)
-    mn-requirements (0.5.17)
+    mn-requirements (0.5.18)
       isodoc-i18n (>= 1.2.0)
       metanorma-core (>= 0.1.0)
       metanorma-utils (>= 2.0.0)
       tsort
       uri
-    mn2pdf (2.78)
+    mn2pdf (2.79)
     mnconvert (1.89.0)
-    moxml (0.6.34)
+    moxml (0.6.35)
     multi_json (1.21.2)
     net-http (0.10.0)
       net-protocol (>= 0.3.0)
@@ -937,18 +926,18 @@ GEM
       bigdecimal (>= 3.0)
     paint (2.3.0)
     parallel (1.28.0)
-    parsanol (1.5.38-aarch64-linux)
-    parsanol (1.5.38-aarch64-linux-musl)
-    parsanol (1.5.38-arm-linux)
-    parsanol (1.5.38-arm-linux-musl)
-    parsanol (1.5.38-arm64-darwin)
-    parsanol (1.5.38-x86_64-darwin)
-    parsanol (1.5.38-x86_64-linux)
-    parsanol (1.5.38-x86_64-linux-musl)
+    parsanol (1.5.42-aarch64-linux)
+    parsanol (1.5.42-aarch64-linux-musl)
+    parsanol (1.5.42-arm-linux)
+    parsanol (1.5.42-arm-linux-musl)
+    parsanol (1.5.42-arm64-darwin)
+    parsanol (1.5.42-x86_64-darwin)
+    parsanol (1.5.42-x86_64-linux)
+    parsanol (1.5.42-x86_64-linux-musl)
     parslet (2.0.0)
     plane1converter (0.0.1)
     plist (3.7.2)
-    plurimath (0.12.3)
+    plurimath (0.12.5)
       amath (>= 0.2.2, < 0.3)
       bigdecimal
       htmlentities
@@ -961,6 +950,7 @@ GEM
       ox
       parsanol (~> 1.3, >= 1.3.116)
       parslet
+      rhoella (>= 0.2.2)
       thor
       umath (~> 0.1)
       unitsml (~> 0.6.4)
@@ -978,9 +968,6 @@ GEM
       parslet
       postscript (~> 0.2)
       thor
-    pp (0.6.4)
-      prettyprint
-    prettyprint (0.2.1)
     prism (2.1.0-aarch64-linux-gnu)
     prism (2.1.0-aarch64-linux-musl)
     prism (2.1.0-arm-linux-gnu)
@@ -1000,10 +987,6 @@ GEM
     rack (3.2.9)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.2.0)
-      logger
-      prism (>= 1.6.0)
-      tsort
     rchardet (1.10.2)
     rdf (3.3.1)
       bcp47_spec (~> 0.2)
@@ -1016,11 +999,6 @@ GEM
     rdf-xsd (3.3.0)
       rdf (~> 3.3)
       rexml (~> 3.2)
-    rdoc (8.1.0)
-      erb
-      prism (>= 1.6.0)
-      rbs (>= 4.0.0)
-      tsort
     readline (0.0.4)
       reline
     regexp_parser (2.13.4)
@@ -1072,28 +1050,14 @@ GEM
       uuidtools
     reline (0.7.0)
       io-console (~> 0.5)
-    rexml (3.4.4)
+    rexml (3.4.5)
     rfcxml (0.4.6)
       lutaml-model (~> 0.8.0)
-    rhoella (0.2.0)
-      bigdecimal
-    rhoella-cldr (0.2.2)
+    rhoella (0.3.0)
+    rhoella-cldr (0.2.4)
     roman-numerals (0.3.0)
     rouge (5.1.0)
       strscan (~> 3.1)
-    rspec (3.13.2)
-      rspec-core (~> 3.13.0)
-      rspec-expectations (~> 3.13.0)
-      rspec-mocks (~> 3.13.0)
-    rspec-core (3.13.7)
-      rspec-support (~> 3.13.0)
-    rspec-expectations (3.13.6)
-      diff-lcs (>= 1.2.0, < 2.0)
-      rspec-support (~> 3.13.0)
-    rspec-mocks (3.13.9)
-      diff-lcs (>= 1.2.0, < 2.0)
-      rspec-support (~> 3.13.0)
-    rspec-support (3.13.8)
     ruby-graphviz (1.2.5)
       rexml
     ruby-progressbar (1.13.0)
@@ -1273,21 +1237,21 @@ GEM
     xmi (0.7.10)
       lutaml-model (~> 0.8.159)
       moxml (~> 0.6)
-    yeptris (0.6.104.0-aarch64-linux)
+    yeptris (0.6.106.0-aarch64-linux)
       ffi (~> 1.15)
-    yeptris (0.6.104.0-aarch64-linux-musl)
+    yeptris (0.6.106.0-aarch64-linux-musl)
       ffi (~> 1.15)
-    yeptris (0.6.104.0-arm-linux-eabihf)
+    yeptris (0.6.106.0-arm-linux-eabihf)
       ffi (~> 1.15)
-    yeptris (0.6.104.0-arm-linux-musleabihf)
+    yeptris (0.6.106.0-arm-linux-musleabihf)
       ffi (~> 1.15)
-    yeptris (0.6.104.0-arm64-darwin)
+    yeptris (0.6.106.0-arm64-darwin)
       ffi (~> 1.15)
-    yeptris (0.6.104.0-x86_64-darwin)
+    yeptris (0.6.106.0-x86_64-darwin)
       ffi (~> 1.15)
-    yeptris (0.6.104.0-x86_64-linux)
+    yeptris (0.6.106.0-x86_64-linux)
       ffi (~> 1.15)
-    yeptris (0.6.104.0-x86_64-linux-musl)
+    yeptris (0.6.106.0-x86_64-linux-musl)
       ffi (~> 1.15)
 
 PLATFORMS
@@ -1307,14 +1271,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  debug
-  kaleidl (= 0.1.6)
   metanorma-cli
-  metanorma-document (~> 0.5.19)
-  metanorma-iho (~> 1.4)
-  metanorma-taste (~> 1.1)
-  rspec (~> 3.13)
-  uniword (~> 1.5)
 
 CHECKSUMS
   activesupport (8.1.4.1) sha256=16ac4f341ca65c85a1fcdb8ac73f68891aae9e3c4a6f9c3a27daed8b00017ed7
@@ -1335,7 +1292,7 @@ CHECKSUMS
   bundler (4.0.24) sha256=16ca64e20816a0cf151a948fb141d788602996d2b4d73577b74388fe84fa98bc
   cabriolet (0.2.4) sha256=fde76321a5b7ee5506581c01aeac44e4476332bc64fe7ae1a07a72227a318e9b
   camertron-eprun (2.0.1) sha256=6d5dc4cf7989622d7f7fdd4888d4fc2a831984c6b6a589bbaecdecd29d3fe2c1
-  canon (0.3.131) sha256=5fa7c64dcad584707fb06d7cf5eebee70e80fe56b407229b6e65973c8092d59e
+  canon (0.3.132) sha256=2d08171871bd5693fc485c85d0d3bb75e73a1bd161783f17b0f0e1c94b5b68dc
   ceradoc (3.0.5) sha256=bb1a7ac777b7e9682f5d3ba6e46ae72c2bd1c49cadeb8cdd258464acc3df653d
   ceradoc-adoc (2.0.41) sha256=89b0b3b6d3f3bad4143f76a6b896063d93fd4d87e01f2083f4fbe238a0e42560
   ceradoc-html (1.1.27) sha256=9e90d6cfd93a2cd63d981b23c2c914e85a86e10e1f302f60f4eadd92aa98d925
@@ -1345,12 +1302,11 @@ CHECKSUMS
   connection_pool (3.0.3) sha256=e0f8ee3ee0039396753e06e8a2dde0ef028e40f7df29e97f57da7577c489cb5e
   crass (1.0.9) sha256=5d39d4246b0b2d42abf3af08dde783c0d1015d3e7dbec0e764bbf0c61baa215c
   csv (3.3.7) sha256=15a3f16f6628da8664d455eb634e7f22031bcf53044923caf56975109e71b9f8
-  debug (1.11.1) sha256=2e0b0ac6119f2207a6f8ac7d4a73ca8eb4e440f64da0a3136c30343146e952b6
-  diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
+  diff-lcs (2.1.0) sha256=dbb79800bf020b1c864a045e12fae8901b4986559f4078b79fe0541975506a7a
   domain_name (0.7.20261117) sha256=13f6a6cc6190892a75041b606d90bfb358ecbd869c1099fdd57b83b11d79269e
   down (5.6.3) sha256=f8b348cbc4842bb4eec15c9a74188e2640672bd4520da45738ddf384a23aaf3c
   drb (2.2.3) sha256=0b00d6fdb50995fe4a45dea13663493c841112e4068656854646f418fda13373
-  ea (0.6.178) sha256=4ae5fd76135de0a443e24d72f4d18bc8303355958e0b8e75423624bc030fbbef
+  ea (0.6.183) sha256=68e5c1eda599b8ad9dab3011b1517e0fc093efea3de8ba207ed989d89b67570e
   ebnf (2.6.0) sha256=e746a316caa885cc45e243dc33efc194943956760bc9bc13948de1732fbcf63e
   emf (0.2.0) sha256=6b3add05605260d646ec1d732da139eb972016c6fe4547aa60846a2ac2f542fa
   emf (0.2.0-aarch64-linux-gnu) sha256=c94e82c3ded5bc37817ec4cfbbd7237de5a92f47f8e265383b22943dd0f31a47
@@ -1360,16 +1316,15 @@ CHECKSUMS
   emf (0.2.0-x86_64-linux-gnu) sha256=393f7d558034e924379246ca3be9ac7e1293d4cb975ff6992f87256dd7cfb7a7
   emf (0.2.0-x86_64-linux-musl) sha256=a5bdc61de5f30cc64be14d6b020fdf2d2ace9b953c721b44e7ec999c5fd06d86
   emfsvg (0.1.5) sha256=7d38561108818808c3be5b1247649072a8bdf2351cffd4d007fc6fc0f3ff53c7
-  erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
   excavate (1.1.1) sha256=72fb5b14ff79edb810655a920f1dc6b92590381dc856bd3ccc1f27f1b19431e9
-  expressir (2.5.3-aarch64-linux) sha256=11375fec0a9e490dbf1c198b9a502a8a95bee19ef953c240f1d7f5920ca9762f
-  expressir (2.5.3-aarch64-linux-musl) sha256=1bb93066a01cd1c7405cf832e8f3df10f75291e2cc18db1a17a2fe9e212b1e12
-  expressir (2.5.3-arm-linux) sha256=1aa3a2e292a329a1dcbca629eabb8d76cba45b3dfe48b3ba403732a1cc25d61a
-  expressir (2.5.3-arm-linux-musl) sha256=deef3f183ca0eaea21a2ff91ff141b5554fe07d5a7f50d9014deb208ebe9e63d
-  expressir (2.5.3-arm64-darwin) sha256=fea31a2ea84ace3f20554322cc5aba862cc907dcebf7c03fe75bdb57a06259a6
-  expressir (2.5.3-x86_64-darwin) sha256=51bd7f841c2a1030115e21e493555e32d74fa364bca3f8733656ca62350adb39
-  expressir (2.5.3-x86_64-linux) sha256=b27de4dbb13e2adcbfc482b3aee0e83f13d057982c69e49a51b3f19e5c8daa30
-  expressir (2.5.3-x86_64-linux-musl) sha256=abc0a852fcf4d46b03ec01d645db79e62d8f2fc803ea98d95c7867458207bed8
+  expressir (2.5.6-aarch64-linux) sha256=677d16495f3f0dabafda5213922f9c3a3ff2cf9965b644865cb6c3f0f9cb618c
+  expressir (2.5.6-aarch64-linux-musl) sha256=3d54421a66ded52c4f1a338d1bd193e51f641757b01a504b691ff4728b3d085f
+  expressir (2.5.6-arm-linux) sha256=31f1c57509a5d6d5c9e6671a6e3565d38f935360111e6c30810c35e1048dbea5
+  expressir (2.5.6-arm-linux-musl) sha256=24a30c95bd0bc0f128bbc810e9571228526e88ab9f5e7444465594cce97c00cb
+  expressir (2.5.6-arm64-darwin) sha256=e3c29cf1089006ba1114d1c388ffaf13a92c9c58b8ae8296c1c4bfb7f376dd1f
+  expressir (2.5.6-x86_64-darwin) sha256=35957410d70ef77124d53b6767ddd637751d18e085dbe9de3194240149947e41
+  expressir (2.5.6-x86_64-linux) sha256=fd9180307ec2d28a0b38848414de322d1f2b41914b9980dba56893f409535ef0
+  expressir (2.5.6-x86_64-linux-musl) sha256=755c5a6b87e00fce51cbbaba5871c4f2d24855e41f140171fd2d6d73ad0cf55f
   faraday (2.15.1) sha256=8708154deda739c5e86cc42b74960e23e8491fce0eba9e11639a6a34b1ac288f
   faraday-follow_redirects (0.5.0) sha256=5cde93c894b30943a5d2b93c2fe9284216a6b756f7af406a1e55f211d97d10ad
   faraday-net_http (3.5.0) sha256=2e7094c34e38754ee048cc3df47376f8657005d9375f8473bce1c3b526a22e36
@@ -1386,15 +1341,15 @@ CHECKSUMS
   ffi (1.17.4-x86_64-linux-musl) sha256=3fdf9888483de005f8ef8d1cf2d3b20d86626af206cbf780f6a6a12439a9c49e
   fiber-storage (1.0.1) sha256=f48e5b6d8b0be96dac486332b55cee82240057065dc761c1ea692b2e719240e1
   fiddle (1.1.8) sha256=7fa8ee3627271497f3add5503acdbc3f40b32f610fc1cf49634f083ef3f32eee
-  fontisan (0.4.55-aarch64-linux) sha256=53ea76bf493f433f646adbb43c7178ac69aa413d89b0d501df7a5a2a19b59bd0
-  fontisan (0.4.55-aarch64-linux-musl) sha256=c4a923f84fc899ccf5a282db8101b92b91e213493d81ae03e2b7179603888199
-  fontisan (0.4.55-arm-linux) sha256=d494d48fc1a77525e091ed6144e30d8822d784ff3ecd13b69f7333f2c5857c69
-  fontisan (0.4.55-arm-linux-musl) sha256=7b1b732d5de4c744bcb59fa3e0f8b015874333c428185b2bdf48a91723d27173
-  fontisan (0.4.55-arm64-darwin) sha256=b410469d1c41ea7a49d2f4289aabbdd1cb8a7c333c5b457d66342b5280787053
-  fontisan (0.4.55-x86_64-darwin) sha256=91cb44c7ea514f190972874e80a6585ea1d303310ff7f3bfc9223bd8b523ae36
-  fontisan (0.4.55-x86_64-linux) sha256=0945a931de97720589ae7a7a08fbe22d1aadfe488067f68921238cc442ddcee3
-  fontisan (0.4.55-x86_64-linux-musl) sha256=0b2150163c608e7b8bd3b2d732d1699bbc0290ec073a3fefe572aff57452ff2a
-  fontist (3.0.44) sha256=5a96ca190d27075480a2ae1c6a751011172ea7a2f04f707a57567523c33541bc
+  fontisan (0.4.56-aarch64-linux) sha256=ec512df0b70a4442b32a5c04e4bb245ce77c4e8fb0a7e62603ab57135e6533a1
+  fontisan (0.4.56-aarch64-linux-musl) sha256=0175f7650ec6e957c0bd42c1a7d9ffc5ff4b1ebcbaa6ee72351499e3841d4563
+  fontisan (0.4.56-arm-linux) sha256=1a8c3eb6fef24d273f284c56914c7b53bb9e9f77129fdf6f3bae4d72248945ed
+  fontisan (0.4.56-arm-linux-musl) sha256=8d13f907d5b5f74859e0b7b8ca808751e1ba5aface1619787432f1ff7f1b1c5e
+  fontisan (0.4.56-arm64-darwin) sha256=7164d924b8103457545ec965a2006d9fa764211cfeb883612d1df16af5a912ef
+  fontisan (0.4.56-x86_64-darwin) sha256=3800f50867ba1b252743d44dd8b943f9a27914f1ed1eed80ee12935204095df4
+  fontisan (0.4.56-x86_64-linux) sha256=344ef138290a9a64eba756f3a6304d630c07a25c1430b7d1fd57e4796648b756
+  fontisan (0.4.56-x86_64-linux-musl) sha256=fa6e6bb3e18449e49283a5be06bc0300dc1821df7c0b0895d8379d616d008943
+  fontist (3.0.46) sha256=10c44f7ebfb827d9ca00bddf2746db1047bf734522aea09c263a5955f1f7122d
   fractor (0.1.11) sha256=8d7bc3c65d95ace546e29d6887fccc61fd69fd0540256e58f0ed758fc6e7d3e2
   fuzzy_match (2.1.0) sha256=e97e25d0eaee48a5f77ed970d007c7b6ff3c6a6858303fead2d1986859204dfc
   gb-agencies (0.0.7) sha256=6c363d9653fbb03a1e3ea2c3610439e986bee1d53af90ce18f26e8da0b742797
@@ -1418,10 +1373,9 @@ CHECKSUMS
   ieee-idams (0.3.0) sha256=a63b76e44f128b5cd6042fdda9d535a83a9a8cbed435192d59b75e3cfd99cbdf
   image_size (3.6.0) sha256=1b9c4196cb658bf503a887920543a3991e927a4b767a5c770fb9665bce0dcb28
   io-console (0.9.5) sha256=83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5
-  irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
   iso-639 (0.3.8) sha256=48b8104a4b55367fda347609e36ef8eeb3a0b4d048b36365371c274958be7535
   iso639 (1.4.0) sha256=819b2a085a102c146d4f259a4cd520ecf788738ec1e837848527db993857143d
-  isodoc (3.7.35) sha256=4ea6a3cfeb50607237e5af0c05802afeb5c79d6a20e5a4a99b0069bf2dedc21d
+  isodoc (3.7.38) sha256=6a60b766db3052cd58beaca6aab8c7c72c1b077eb01f4d7bfb2b508af3004dca
   isodoc-i18n (1.5.6) sha256=18ddd3e8a1b750ad796f7f8278026e21d05e698c48c8266e0fccabbc9b46a745
   isoics (0.1.13) sha256=57d3a1e30817e03fe8e2442bf62ec5b17e101bae0eea2c0f507030fe834c7482
   japanese_calendar (0.4.2) sha256=4357d4232215f498f905204d503d0cf4b88999e3be589e5e4e1168ca27e6c11d
@@ -1429,7 +1383,6 @@ CHECKSUMS
   json-canonicalization (1.0.0) sha256=d4848a8cca7534455c6721f2d9fc9e5e9adca49486864a898810024f67d59446
   json-ld (3.3.2) sha256=b9531893bf5bdc01db428e96953845a23adb1097125ce918ae0f97c4a6e1ab27
   json_schemer (2.5.0) sha256=2f01fb4cce721a4e08dd068fc2030cffd0702a7f333f1ea2be6e8991f00ae396
-  kaleidl (0.1.6) sha256=1fd07a6180e207828087242166940ad2a11929376481c149f63f9ad8d1db4931
   ladl (0.1.5) sha256=9c719be171f8f2032250010a7922cd70457f2830e4dcc40c10a80d28b1e93e0a
   latex-decode (0.5.0) sha256=1c16650dd05afc9ce69ef625a0505cf8a9a0331720eea637aae7b6f770191d53
   latexmath (1.0.1) sha256=77c2a861354f786529ebfaeafdcdca098611b81b4b24406a6ca4c25e2e583e8d
@@ -1458,55 +1411,55 @@ CHECKSUMS
   lutaml-graphviz (0.1.0) sha256=790188290e17a044f8d85abe5be2a8e51f34376e0dedbfbffae58c6f40f8f267
   lutaml-hal (0.2.9) sha256=a685015d43ff7fa17e486991d8bd6d965186c2c36bd67c2c79946b0c0338f5db
   lutaml-jsonschema (0.1.30) sha256=1fdf2727c052e80e77ad467cfecba6dccccde5fa4f79119af18809e1c2ae8202
-  lutaml-model (0.8.198) sha256=46f79c406aed656f61397b07d284151b736ec8380f771ff23a2339a3f3559187
+  lutaml-model (0.8.203) sha256=0d0fb7648397b37bd945ed5bb69629409ec9cf89d15a285c0f08e1a96c8b9084
   lutaml-openapi (0.1.7) sha256=f8924eaf6e866a3ad60e5654541b136a2337d72edd689a48ecb27ceed0c03d80
   lutaml-path (0.2.4) sha256=cbcc1c78e3630a35bb3a33cfc2a616329b771af690faa1584f6af962d05b8be2
   lutaml-store (0.3.14) sha256=3d0004ac724ef591defe8903bcc4adce6d64c314f4a69b982ade41cd81945452
-  lutaml-uml (1.0.4) sha256=91a47d8e239746a991ce361ad0c342dde0817f1a3abd0923548ca4bd1dce7c6e
+  lutaml-uml (1.0.5) sha256=bedf0239080c49dd274813880171bf6f97a283386654f2606209e85a13b2a2c6
   marcel (1.2.1) sha256=1678e9360e32f9eafa917c80029e2f6d10b2715c66a4b87b6d0da9b9cd1f859f
   matrix (0.4.3) sha256=a0d5ab7ddcc1973ff690ab361b67f359acbb16958d1dc072b8b956a286564c5b
   mechanize (2.14.3) sha256=077f891f4569ccbb2abe11dc95e5164ad8ec415be64f021e4055a4fe27a5ff32
   memo_wise (1.13.0) sha256=30220c38c4cef410849bc73553c58664dc2c91c6379e4a1df22aea02358b716b
-  metanorma (2.5.30) sha256=a4af134c5902c96e15ee231afc8f1a1557418fd5e5ef7c3ebe1c63b6dc294ccc
+  metanorma (2.5.35) sha256=f9fdd549378315ce53a785ecea0c21581d99b2857406fc5e1d43062daa365628
   metanorma-bipm (2.9.6) sha256=fd187c0339e17156577d7f2c7fcfddb3b63720a009a0a1e21cf6608d0b48aaca
-  metanorma-cc (2.9.5) sha256=b57c91c2210dc5c95765d70b465fc0691ee2d946efcc52a5e5bce0cae896c389
-  metanorma-cli (1.18.11) sha256=fe1b078969e010fb09381dd3d50cdad4d5ae77503bed7818353272d8fac363e7
+  metanorma-cc (2.9.6) sha256=16e26edc978b384ed20c486e49f02360a2301e8a0120cbfe05a677809a0ff742
+  metanorma-cli (1.19.0) sha256=21efb24aa43f692943144c6a1cd21815ea35bed39cd1044daf20fdbe96097b07
   metanorma-core (0.2.15) sha256=341992c5fdb6892807d342d50fea3a2edb3120c99b04083eab25bad9a0bbe4c9
   metanorma-document (0.5.29) sha256=61a3510a8617111ce199028044e3558b340bc4727f96c444c6cc31577a1dbf9f
   metanorma-gb (1.5.16) sha256=3252907cdd0460f5359d93d0e3180e2ef92370b246f491a4a891c59a785a537e
-  metanorma-generic (3.5.4) sha256=7faf1640fd42d400a6acd423ca34f4b31c3fe234cdc600e8a7b1d7ff284b60ba
-  metanorma-iec (2.9.6) sha256=21b2398fc9ab7d4ec63ca8fa220662b6170ce4787f0091235b5a256c389d3e98
-  metanorma-ieee (1.7.5) sha256=b560efaf8e2265169a786e54203c22f5506274ae9d9f5b84c9d3af9ce7c24360
-  metanorma-ietf (3.7.27) sha256=2d62653f25ad7549a858dc714f77dabf541c6fb505664825b92aaca28d2e8e10
+  metanorma-generic (3.5.6) sha256=349028622c85c4cfcd120c8d6d9bf9bb29455274550be6b9d70b0449235da3ba
+  metanorma-iec (2.9.8) sha256=e5587f9ee4fdaa18fc70aa3780c00fea622010d23a5b503068071e342e69b9f1
+  metanorma-ieee (1.7.7) sha256=b13e6d5ad0c9721c95ce89dc545d2b7e211457b81ddb0ac2bb694b41ac0bfb54
+  metanorma-ietf (3.7.28) sha256=c462b44dbb6a3ef37da9b8a3bad2db61e0d75c2303775e703dd6da73cee432d5
   metanorma-ietf-data (0.2.0) sha256=3bae28b99b24212cc8b92dc3def3559dbeaf8868b319da8c21d42bda3f09bbf7
-  metanorma-iho (1.4.13) sha256=6241ba4b33e6f9f012dc8c4d29791e952d4ab91a13eece86e4bdbe6d0f4e0fdb
-  metanorma-iso (3.5.48) sha256=5b51af31116882421af97109a8cc300162fc428b88610fedfc44e2e29a7bc356
-  metanorma-itu (2.9.9) sha256=7b1a7ce1d304261dc396dccfef9e5c804604d079d5534f0c97b00f22a5dbd9f8
-  metanorma-jis (1.2.9) sha256=602c446b68787ced03127b0355b588b7dbba047671ddd6f15316080654fd74e6
+  metanorma-iho (1.4.14) sha256=5b01646c65799b25abd0c297c98811ddd5c9342d53829dada1daec33c0f73e76
+  metanorma-iso (3.5.50) sha256=396a46d322174c91103aafc0551a19b2373a905e8fd36e864c51c2c03fb5a0c7
+  metanorma-itu (2.9.11) sha256=63579c1c50764f5d9f1468970c38e590fab8da57030f52a7e7cc2682c17b62ec
+  metanorma-jis (1.2.10) sha256=deebdecb88a209daa6758cd414c7ba93710129040782b8d2d1fe2f32c4d28c49
   metanorma-m3aawg (2.2.10) sha256=9cd6e93ca46fb2ad422b3c0992adffd74f7d81331e4502a02166b486c8704d60
   metanorma-mirror (1.0.0) sha256=46bcfd1ea62b5225b031e4f8262ce4917107f65c5939ba45afaccaaf796c24d0
-  metanorma-ogc (2.10.3) sha256=36a97c3565113471b04548e1763ad68b2823b2e52d25295f41a51867ec9be1fa
-  metanorma-oiml (0.1.8) sha256=2de1ead12915a79bd156281d812e08dabd8075c18698a7c8084f0f429512bddc
-  metanorma-plateau (1.3.9) sha256=5b7a0badb3785e6a313a1311076429467e9de270df850526303395f773cdb4d0
-  metanorma-plugin-glossarist (0.5.12) sha256=9ba546a7a6d3b2a9a28ebe7b887b1bd0b91e8b20bd99dac44bcfdb6999566410
-  metanorma-plugin-lutaml (0.7.97) sha256=9ba678c27893c30d4148495166f7e0cf9dcbfd748404bf8da5be2c22662bcc40
+  metanorma-ogc (2.10.5) sha256=2119ac3c65662a1f7749cdbb12b6c01cde411b1b990a029ebeff298bfc7d7e06
+  metanorma-oiml (0.1.10) sha256=302d78bd0f0985136ff8cb7e9155c91f3e9d2f49e74131ee3876c581b4fe6fd0
+  metanorma-plateau (1.3.10) sha256=40024e10637279a49bfdc0c4896f799592fc888e7235194b092e9b2647e7576b
+  metanorma-plugin-glossarist (0.5.13) sha256=a2576add8406f2572a89e872022ee9fee903c57833badcce709bdbc1be4c60a4
+  metanorma-plugin-lutaml (0.7.98) sha256=3b3df962fb3be58cc1499b316593a7563a6e2a8a47f49e0b875c22e142c8cfe8
   metanorma-plugin-openapi (0.1.7) sha256=3871d4be0294f1791854331e16503f8ab7d97ea8c4852006cf7dd5cd629f0a8c
   metanorma-plugin-plantuml (1.0.17) sha256=932a2d96efd9b993c8d87de3d7d49d017e3f79056962a4d54d88abd5373c38a6
   metanorma-release (0.2.28) sha256=470a9fddf5afb5d95505ab1d0637c637a4c3c8030da3ea71134c6f8dd9e6c441
-  metanorma-ribose (2.9.3) sha256=141bda64a6e87676336df8b1fb4b7ce26d2511562820e80caa037e869b20657d
-  metanorma-standoc (3.5.40) sha256=8b27243c91178af8d527aadac7099428a8dd8e3f22d64ce08d3ddc7888331dc0
-  metanorma-taste (1.1.31) sha256=8e1f65b5d798cc5bbeaa53da78ebf3c9a0eea7fad1a6c8f6d3691dd1bc16c63b
-  metanorma-un (0.12.26) sha256=e29798b160b49f4e169083ab20e89a917b6a62d71656ebc87728596c348a321a
-  metanorma-utils (2.0.16) sha256=b4ce788a56f03c4c59b7baf468ce86b4f2e95a72f583227d9ce4e650e426aa10
+  metanorma-ribose (2.9.4) sha256=032bb91fe824c125005f57ce77fd23fe0109a943f90a8acce91b5d5da5ceafd4
+  metanorma-standoc (3.5.43) sha256=d1fd2c05835c83d5ab53a162a1d87d1eb209fc95cb4b85c3a2be4f4742958dbd
+  metanorma-taste (1.1.32) sha256=76068d0ef001181c27315f2c66c871b8fdb9c0e63091e0261e4910d18790d55d
+  metanorma-un (0.12.27) sha256=9a4cdc4b8c75001561073465f3569b6a65584e9d1121a2d91561eeed2f45b0fb
+  metanorma-utils (2.0.17) sha256=405f25cd704eda99de5be515044062447fb12973212c3a92b48ca458d476b89f
   mime-types (3.7.1) sha256=9b985a987dc09f3ff2c6ad9ca61a8f4eea7b75ff33c55c101ae7251198590064
-  mime-types-data (3.2026.1129) sha256=8a0489384527c1c4823681887adfef088efab3dba08f4cbff977ed9adb86cfca
+  mime-types-data (3.2026.1202) sha256=85bc6105213f933e341a9a94c733e5d20e2f6d47a6cdff85e2023a139387715f
   mini_portile2 (2.8.9) sha256=0cd7c7f824e010c072e33f68bc02d85a00aeb6fce05bb4819c03dfd3c140c289
   minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
   mml (2.4.10) sha256=a109df9d7e47b04cf951797ded3dabf7de75a0b01220d9cad1e75963e10edd4c
-  mn-requirements (0.5.17) sha256=28e54938a9dfebf824370d8cf5eb9a4dd04e2c777dc40072b6c6219c28458fcd
-  mn2pdf (2.78) sha256=a1a7a7f0cc2de2440fa42750f9fdc991d769e96c146eaabd5267f79b180c19dd
+  mn-requirements (0.5.18) sha256=77178ce963b0c233e5dbe5d572dbc6e9464a5925570e63c97da76582f4bf66c9
+  mn2pdf (2.79) sha256=7501949816fa1c4c55f5a98486b45f03db0d0279e3a823ba2c148efe4da5114a
   mnconvert (1.89.0) sha256=02edfbf41118a8ff767f7c04f44db0c1faaed84e326f417fb24c4ed4e25f4b53
-  moxml (0.6.34) sha256=a0f4918c4801fdf231ee698a0e0c8afab828ed970adcd99bbf1d4680ae47abba
+  moxml (0.6.35) sha256=aa16e042bc5289c39a60186a6ae099bfe2db8d2cfced64f40badcc38d795f58d
   multi_json (1.21.2) sha256=245531eaf54bdba57aba515ff08b4503505c5e09911daa89c5a561e2f85bea8e
   net-http (0.10.0) sha256=1a2ff6e37a05724973c43f2bf7bf105f59c36a4cd0a7e9b1c021a0a566987c27
   net-http-digest_auth (1.4.1) sha256=4b8ad50ed8d180a58db5d6c49449b987dd0466fe01e24037945bc007562a08db
@@ -1532,23 +1485,21 @@ CHECKSUMS
   ox (2.14.30) sha256=c6f621ced5212111a84439c8c2ab3926d908d4789d8bfa74bbec2f1beac745c5
   paint (2.3.0) sha256=327d623e4038619d5bd99ae5db07973859cd78400c7f0329eea283cef8e83be5
   parallel (1.28.0) sha256=33e6de1484baf2524792d178b0913fc8eb94c628d6cfe45599ad4458c638c970
-  parsanol (1.5.38-aarch64-linux) sha256=8af2c65658b301e113e47a2f88f95b589837fcf4f9262064b341a0877a0d24ca
-  parsanol (1.5.38-aarch64-linux-musl) sha256=48344a887c7cd5f6f1f32216c9572a204c9b188a7c15d6a46d06f35f17ac85a1
-  parsanol (1.5.38-arm-linux) sha256=765b4ab186d4efa62ee76c1b3756243f5615d99e34328efebfe4da305ca61ce7
-  parsanol (1.5.38-arm-linux-musl) sha256=984af65a6c07b76bce7cb6af5be433314e51c3ee975b1d1b43b8c00ba5d27310
-  parsanol (1.5.38-arm64-darwin) sha256=7d4dd9cba0bf1dcbbcf6f7050b8721167b2594cd46ab393fa0553b8ef1416bc9
-  parsanol (1.5.38-x86_64-darwin) sha256=ff1695919051798b0f391d69aa1347ca40c1441958b3bbbe8a560b55b7764504
-  parsanol (1.5.38-x86_64-linux) sha256=2985269430190af2616764efeb8eeebd88319d26a55b4fd771e056545a1160a4
-  parsanol (1.5.38-x86_64-linux-musl) sha256=ccea19e45d7095eb80958ac11451f2675c8faf41b71d370f78a029b8b203d162
+  parsanol (1.5.42-aarch64-linux) sha256=919e84a835ac884423e0c06f1c05201301626a71e72b26b84ab168a95f3eb6f5
+  parsanol (1.5.42-aarch64-linux-musl) sha256=9bbd24340efffe734159411960f88d13de5a367a7ee6fdedef2ae90bd68b73ba
+  parsanol (1.5.42-arm-linux) sha256=301ffdeb0a8fd1d886633f9540e34ddc975c222a664e95b316332c8d6b8bbf84
+  parsanol (1.5.42-arm-linux-musl) sha256=daddd5b06e60bfacaaa3fee89dbb4e7c13df35a8064dfe63308c46a54788f6fa
+  parsanol (1.5.42-arm64-darwin) sha256=bad2bfaf40a2b1b05fc2754fbb9e9b01133191259569b986700e50284f48ac11
+  parsanol (1.5.42-x86_64-darwin) sha256=036280bbe75de22070b22bb94d4f60ac64c12ba1f01857d61334cc5d80dfbe44
+  parsanol (1.5.42-x86_64-linux) sha256=03f54a8a3721217d020255391695318fa0f1eba4e4ecb3466824565910e1f3e6
+  parsanol (1.5.42-x86_64-linux-musl) sha256=fee50e209fc34d8c7be8bb63ea5288fa0ca21bf6c97e0af1db65143c0678d6f4
   parslet (2.0.0) sha256=d45130695d39b43d7e6a91f4d2ec66b388a8d822bae38de9b4de9a5fbde1f606
   plane1converter (0.0.1) sha256=86c5dd19ba46c013c0e1780499657702a21d75e05611275714db2dc3773703a9
   plist (3.7.2) sha256=d37a4527cc1116064393df4b40e1dbbc94c65fa9ca2eec52edf9a13616718a42
-  plurimath (0.12.3) sha256=a8e293c8afe410c24fd6e2ddafabf4fbd139e898c651a42c84e079f354c92cd9
+  plurimath (0.12.5) sha256=f5de6ce8884002238ce426d5e19b3e49bd0739797af936c77651313277e9a3d8
   png_conform (0.1.7) sha256=17a3d9498de313e5af685b8539e1617608d7fadc6c9b36f7b63c05df93a63f01
   postscript (0.2.2) sha256=a22fc49f727f501c0a799e5d098c036daeaf0447ccaa2cd67be0c7d037c81aca
   postsvg (0.3.1) sha256=303550c9e8d0cff1c522c22d09fc534158f5247e946c70b1ddcf2ea0e6a95446
-  pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
-  prettyprint (0.2.1) sha256=d555d57ea6d7cf001d4774b693546a6bd88bec1e778ddffb5c60b68ceec4b7d4
   prism (2.1.0-aarch64-linux-gnu) sha256=808dddc72def68e1a0463689414c97e0ba211938eddbab05387a4844aa2b3ec2
   prism (2.1.0-aarch64-linux-musl) sha256=dd1a0732620c1e575dabb07a297a62911fabd72f8e20ce850b522a866f877930
   prism (2.1.0-arm-linux-gnu) sha256=96b2426b9dbab05448c4add735619929042be3cd7e871ff186468121b62bcfa8
@@ -1564,29 +1515,22 @@ CHECKSUMS
   rack (3.2.9) sha256=8235c1d08f0c461bedcff4413bbeba888173e5b09e1332ae951c98f0ee460dcc
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
-  rbs (4.2.0) sha256=51f7b886dcc05bc09e10b901daa6a81829f6adc03101d6ca9ea4aac6103e0674
   rchardet (1.10.2) sha256=e041cb195f464dc10e49ab130f78c8b5956cd9a4f4f6df84e0c183b87c135f33
   rdf (3.3.1) sha256=dda6a2c95198915fc63d66ee270e35d4a76d431720747a2cf97ecd92062fa150
   rdf-aggregate-repo (3.3.0) sha256=5693ccabf4dbbec7113c95e9aab028311f19d6022764fdebc6327f9d55a9efdc
   rdf-turtle (3.3.0) sha256=10320428670be3510364195e68e365b888c458c4a462cfc8c28cdffccc64f699
   rdf-xsd (3.3.0) sha256=fab51d27b20344237d9b622ef32e83e4c44940840bfc76a245ce6b6abba44772
-  rdoc (8.1.0) sha256=befc37880a5cfd36dcb176c748b5fd5ee39dd3536a75e81824e4972ce230f60a
   readline (0.0.4) sha256=6138eef17be2b98298b672c3ea63bf9cb5158d401324f26e1e84f235879c1d6a
   regexp_parser (2.13.4) sha256=1d0547814f57e6f00946957bd0ca201bc42f42cfb08eee89df60998aedcd8a3b
   relaton (3.1.20) sha256=6c73ecc63e211f9a1c8ac7bf4d82fa5cf49bab2369d60420a434bf1f0300f0f1
   relaton-iev (2.0.2) sha256=ec77f5ad4700c8856aaacf9655eaf026c4a87acdfb17eca9af53520e8bf5b638
   reline (0.7.0) sha256=5b012d8e55dbf9d450f12bde2cf7d15ff546ae80b3f8f3b30e570d431815583d
-  rexml (3.4.4) sha256=19e0a2c3425dfbf2d4fc1189747bdb2f849b6c5e74180401b15734bc97b5d142
+  rexml (3.4.5) sha256=65533089925a7cdfd416ba865d44f5bb1d13e106a3d7f2551de678e7bcd3be24
   rfcxml (0.4.6) sha256=b8d06a6742090a80120a97ecd7247223ddb5219a98de07a014f4218fa1a2aeb5
-  rhoella (0.2.0) sha256=d5e0c3e2824d31667d1d8584abb4cea1b78780b208135ab4b1110b5c3701a08a
-  rhoella-cldr (0.2.2) sha256=a0a4d24001a402b4d9d8ce293e1afd638d3eb762888eb9908b3ab02feec5dee7
+  rhoella (0.3.0) sha256=54c29a339c181634e399677a713c6819a78a67efc14aa15c6ad8ca339d8c3979
+  rhoella-cldr (0.2.4) sha256=d97ba27415372594d56687277d313ff3e1b85504503c41579eb21021ec4d9ad5
   roman-numerals (0.3.0) sha256=76f3d7c4b4da10e2352764d3b7d0da27af60eff1fd4c0b02d2415db82908ca24
   rouge (5.1.0) sha256=b77c632842ab7f5147940212f0345808cccfbce864fd5b631d7d12a35ac85452
-  rspec (3.13.2) sha256=206284a08ad798e61f86d7ca3e376718d52c0bc944626b2349266f239f820587
-  rspec-core (3.13.7) sha256=c64ff16d9788119805cbc6a3f4b6d87cc22417c2d25976a3330de136896b5469
-  rspec-expectations (3.13.6) sha256=bf538ca6d367ff5b0d85a87fdb5c0c6038f2cd1308a0eeba07476caa02d22f35
-  rspec-mocks (3.13.9) sha256=ea5c7ff3054a6098ca6039aacef80aec69d5a8a3ef80be8fc88337359b672a30
-  rspec-support (3.13.8) sha256=e4160030309b7e3e9d9863dfe720a35dfcc577162f5402cd68fc8c5258a0ffd6
   ruby-graphviz (1.2.5) sha256=1c2bb44e3f6da9e2b829f5e7fd8d75a521485fb6b4d1fc66ff0f93f906121504
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
   rubyntlm (0.6.8) sha256=054aa45ffcae40db4020d3e41da41f40427aa8733181a2b87751f04ba53ca0d5
@@ -1653,14 +1597,14 @@ CHECKSUMS
   websocket-driver (0.9.2) sha256=e209b7fc987347ece48aec8ef724f6281ae8d3c540bf018f2cfb84923339f576
   websocket-extensions (0.3.0) sha256=1492aabd79218294b564e67e9ee6a90abdac1a2981d35a49848bbc39754f0752
   xmi (0.7.10) sha256=c4d465db5c97cea1106e4049a2839c09cf78cf95e795beead8a8d6786df010e5
-  yeptris (0.6.104.0-aarch64-linux) sha256=0970c13b8f2b325a75fd870aa03e1a7f2f8cc5a41f55be084338e9babe40f94d
-  yeptris (0.6.104.0-aarch64-linux-musl) sha256=757acd7796c2396f2ca2083e5d077b8fdd913738f195023fbe7124e0b4cc096c
-  yeptris (0.6.104.0-arm-linux-eabihf) sha256=05c74a85aaa88d06bf85dd44e94e0ab75d39c9552d6c3ab1e43657d2354ae70e
-  yeptris (0.6.104.0-arm-linux-musleabihf) sha256=bd0f639a492feeaaa897d3002abd2f3bcde7103c4a2e4fab255257347f4a2a3d
-  yeptris (0.6.104.0-arm64-darwin) sha256=7d6e6a8c8a7799a0637d38b085b1c06a8e3cc80563eaab828e9f54b1c0bbf0e9
-  yeptris (0.6.104.0-x86_64-darwin) sha256=710839613e8c3775105db3350333b2f0849d67e2d05a8a2975223da18cc8f130
-  yeptris (0.6.104.0-x86_64-linux) sha256=a8ba2227d32a3e4a152f080d0b14e927b5cb9224036b6cfc0c9b21c8326ccd6a
-  yeptris (0.6.104.0-x86_64-linux-musl) sha256=67f32e58cfb0d5958b307b89854e4eedd6bcaa41d1f96321f8e2d5a7e2aedc29
+  yeptris (0.6.106.0-aarch64-linux) sha256=919e6269f0c8c412cd1a58822a9415dab8330421dfd8b7e39a23395a1a429905
+  yeptris (0.6.106.0-aarch64-linux-musl) sha256=1ebc6954cf40aec343e031517c3e716e46f2c0f4fedbda557128545612111603
+  yeptris (0.6.106.0-arm-linux-eabihf) sha256=0655612287125aef1b9ec47207ee315ce059a190b30c04af462c5bc7a7e12270
+  yeptris (0.6.106.0-arm-linux-musleabihf) sha256=0a7c8e8b8f345b51a41ad2fbba4ede437bd4e4bf89b37a5fba521d1f5e43e769
+  yeptris (0.6.106.0-arm64-darwin) sha256=420a8e410e23af042d398af1236eb6435563afb79c0f664c07e64848edb605b6
+  yeptris (0.6.106.0-x86_64-darwin) sha256=37d7be7eccb9636b4bf35bcad34e4837a4b3e48a7485d21def420d06c8cb2395
+  yeptris (0.6.106.0-x86_64-linux) sha256=3283f4732707f5e5e74ac8138333f5b3c9b93bb9fb9e707787ab8649fde04838
+  yeptris (0.6.106.0-x86_64-linux-musl) sha256=1d450b7d29b6fa263e0e5c7b07ae000ed34167c5f9dc393bc0420a35ae127ae0
 
 BUNDLED WITH
   4.0.24
