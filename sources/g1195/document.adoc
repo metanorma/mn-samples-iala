@@ -12,7 +12,7 @@
 :local-cache-only:
 :data-uri-image:
 :toclevels: 3
-:urn: urn:mrn:iala:pub:g1195:ed1.0
+:urn: urn:mrn:iala:pub:g{docnumber}:ed{edition}
 
 // SOURCE:
 // reference-docs/guidelines/G1195-Ed1.0-VTS-English-communication-competency-testing.pdf

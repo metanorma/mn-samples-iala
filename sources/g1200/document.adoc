@@ -12,7 +12,7 @@
 :local-cache-only:
 :data-uri-image:
 :toclevels: 3
-:urn: urn:mrn:iala:pub:g1200:ed1.0
+:urn: urn:mrn:iala:pub:g{docnumber}:ed{edition}
 
 // COVER (published PDF page 1): "GUIDELINE", G1200, "ATTRIBUTES FOR VTS
 // OPERATOR RECRUITMENT", Edition 1.0, June 2026,
