@@ -7,12 +7,13 @@
 // classifier, which strips clause content at document end; the IALA
 // stylesheet retitles the clause to the printed "Further reading".
 
-== Appended publications
+[bibliography,normative=false,keeptitle=true]
+== Further reading
 
-* Andy, F., Thomas R., Joseph B., & Jeffrey, K.(2025) Individual differences in working memory and the benefit of retrieval practice.
+* [[[further_reading_1]]]Andy, F., Thomas R., Joseph B., & Jeffrey, K.(2025) Individual differences in working memory and the benefit of retrieval practice.
 
-* Boon, P., Theeuwes, J., & Belopolsky, V. (2019) Updating spatial working memory in a dynamic visual environment.
+* [[[further_reading_2]]]Boon, P., Theeuwes, J., & Belopolsky, V. (2019) Updating spatial working memory in a dynamic visual environment.
 
-* Isabelle, G., Stephanie, G., Carolyn, H., Oliver H,. & Lynn, N.(2025) How prediction error drives memory updating: role of locus coeruleus–hippocampal interactions.
+* [[[further_reading_3]]]Isabelle, G., Stephanie, G., Carolyn, H., Oliver H,. & Lynn, N.(2025) How prediction error drives memory updating: role of locus coeruleus–hippocampal interactions.
 
-* Lisa, S. & Christian, M.(2018) Memory retrieval of everyday information under stress.
+* [[[further_reading_4]]]Lisa, S. & Christian, M.(2018) Memory retrieval of everyday information under stress.

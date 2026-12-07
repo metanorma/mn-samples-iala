@@ -1,5 +1,4 @@
-[bibliography]
-
+[bibliography,normative=false,keeptitle=true]
 == References
 
 * [[[imo-resolution-a-1158-32,IMO. Resolution A.1158(32)]], Guidelines for Vessel Traffic Services
