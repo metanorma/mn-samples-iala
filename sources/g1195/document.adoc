@@ -36,6 +36,7 @@
 
 Revisions to this document are to be noted in the table prior to the issue of a revised document.
 
+[options="header,unnumbered"]
 |===
 |Date |Details |Approval
 
