@@ -1,3 +1,4 @@
+[heading=clause]
 == Introduction
 
 IMO Resolution A.1158(32) Guidelines for Vessel Traffic Services [1] emphasizes that:

@@ -1,3 +1,4 @@
+[heading=clause]
 == Introduction
 
 A major factor in the effective delivery of Vessel Traffic Services (VTS) is the competence of its personnel. VTS personnel should only be considered competent when appropriately trained and qualified. It is recommended that competent authorities and VTS providers implement and establish VTS training and certification in a standardized and harmonized manner in accordance with guidelines and model courses.

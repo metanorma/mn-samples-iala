@@ -11,7 +11,7 @@
 :imagesdir: images
 :local-cache-only:
 :data-uri-image:
-:urn: urn:mrn:iala:pub:g1199:ed1.0
+:urn: urn:mrn:iala:pub:g{docnumber}:ed{edition}
 
 include::sections/00-document-revision.adoc[]
 
