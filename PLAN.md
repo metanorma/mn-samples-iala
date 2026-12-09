@@ -60,6 +60,19 @@ Flavor doctypes (first release): `standard`, `recommendation`, `guideline`,
 | Model course | C | training courses; C01xx = VTS, C1xxx = Level 1, C2xxx = Level 2, often multi-part (C0103-1) | Council | course/module layout (source: C0103-1, C2007-1) |
 | Resolution | P/GA01-Res | General Assembly / Council resolutions (GA01-Res.01/.02/.12, A12-01, A13-01) | GA / Council | resolution statements; source decisions in Edoxen format (§1.6) |
 
+Current corpus examples (already listed in `metanorma.yml`):
+
+| Publication family | Example | Source doctype |
+|---|---|---|
+| Standard | `s1040` | `standard` |
+| Recommendation | `r1026` | `recommendation` |
+| Guideline | `g1199` | `guideline` |
+| Model course | `c0103-1` | `model-course` |
+| Resolution | `ga01-res01` | `general-assembly` |
+
+The workflow checks HTML, DOC and PDF output for `g1199`.
+This inventory records source coverage and does not establish render coverage.
+
 ### 1.3 Identity and numbering
 
 - Reference = prefix + 4 digits: `S1040`, `G1199`, `R1026`, `C0103-1`; legacy ids
