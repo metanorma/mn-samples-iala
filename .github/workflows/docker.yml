@@ -68,6 +68,25 @@ jobs:
           # (actions-mn/cache hashes cache-extra-input into the key).
           cache-extra-input: Gemfile.lock
 
+      # g1199 is the end-to-end proof for the IALA chain: every format
+      # of the taste (html, doc, pdf) must be in the generated site.
+      # The PDF comes from the taste's pdf-stylesheet-override, not
+      # from an override in this repo.
+      - name: Check g1199 html, doc and pdf were generated
+        shell: bash
+        run: |
+          missing=0
+          for ext in html doc pdf; do
+            f=$(find _site -path '*g1199*' -name "document.$ext" -size +0 | head -n 1)
+            if [ -z "$f" ]; then
+              echo "::error::g1199 document.$ext is missing or empty in _site"
+              missing=1
+            else
+              echo "found $f"
+            fi
+          done
+          exit $missing
+
   deploy-pages:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
