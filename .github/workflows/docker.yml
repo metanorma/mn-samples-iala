@@ -72,7 +72,7 @@ jobs:
       # of the taste (html, doc, pdf) must be in the generated site.
       # The PDF comes from the taste's pdf-stylesheet-override, not
       # from an override in this repo.
-      - name: Check g1199 html, doc and pdf were generated
+      - name: Check corpus html, doc and pdf were generated
         shell: bash
         run: |
           missing=0
@@ -84,6 +84,17 @@ jobs:
             else
               echo "found $f"
             fi
+          done
+          for doc in s1040 r1026 c0103-1 ga01-res01; do
+            for ext in html doc pdf; do
+              f=$(find _site -path "*$doc*" -name "document.$ext" -size +0 | head -n 1)
+              if [ -z "$f" ]; then
+                echo "::error::$doc document.$ext is missing or empty in _site"
+                missing=1
+              else
+                echo "found $f"
+              fi
+            done
           done
           exit $missing
 
