@@ -12,30 +12,39 @@
 :local-cache-only:
 :data-uri-image:
 :toclevels: 3
-:urn: urn:mrn:iala:pub:r1023:ed1.0
+:urn: urn:mrn:iala:pub:r{docnumber}:ed{edition}
 
 // COVER (published PDF page 1): "IALA RECOMMENDATION" with the "(NORMATIVE)"
 // qualifier, R1023, "MARITIME RESOURCE NAMES", Edition 1.0, June 2022,
 // urn:mrn:iala:pub:r1023:ed1.0, IALA address block and bilingual organization
 // name. The running header title reads "IALA Recommendation (Normative) R1023
 // maritime resource names" (all lower case; cover title is used here).
+
+[preface,type=normativity]
+== Normativity
+
+(NORMATIVE)
+
 //
 // DOCUMENT REVISION PAGE (published PDF page 2, printed before the recital
 // page). Captured verbatim below; feeds the missing document-history cover XSL
 // template (I1 catalogue item):
 //
-// DOCUMENT REVISION
-// "Revisions to this document are to be noted in the table prior to the issue
-// of a revised document."
-//
-// |===
-// |Date |Details |Approval
-//
-// |June 2022
-// |First issue
-// |Council 75
-// |===
-//
+[preface,type=revision]
+== Document revision
+
+Revisions to this document are to be noted in the table prior to the issue
+of a revised document.
+
+[%unnumbered]
+|===
+|Date |Details |Approval
+
+|June 2022
+|First issue
+|Council 75
+|===
+
 // Encoding note: the published recommendation carries no numbered clauses, no
 // contents page and no annex: its entire text is the Council recital page,
 // transcribed below as a single section. Published artifacts kept as printed:

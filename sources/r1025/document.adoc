@@ -12,7 +12,7 @@
 :local-cache-only:
 :data-uri-image:
 :toclevels: 3
-:urn: urn:mrn:iala:pub:r1025:ed1.0
+:urn: urn:mrn:iala:pub:r{docnumber}:ed{edition}
 
 // COVER (published PDF page 1): "IALA RECOMMENDATION" with the "(Normative)"
 // qualifier printed as the second banner line, R1025, "HARMONIZED WATERWAY
@@ -35,11 +35,12 @@
 // DOCUMENT REVISION PAGE (published PDF page 2, printed before the recital
 // page): encoded below as a real revision clause, exactly as printed.
 
-[type=revision]
+[preface,type=revision]
 == Document revision
 
 Revisions to this document are to be noted in the table prior to the issue of a revised document.
 
+[%unnumbered]
 |===
 |Date |Details |Approval
 

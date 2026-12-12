@@ -12,7 +12,7 @@
 :local-cache-only:
 :data-uri-image:
 :toclevels: 3
-:urn: urn:mrn:iala:pub:r1026:ed1.0
+:urn: urn:mrn:iala:pub:r{docnumber}:ed{edition}
 
 // COVER (published PDF page 1): "IALA RECOMMENDATION" with the "(INFORMATIVE)"
 // qualifier printed as the second banner line, R1026, "DIGITALIZATION OF
@@ -43,11 +43,12 @@
 
 Digitalization of Marine AtoN and Services for Vessels of Varying Levels of Autonomy
 
-[type=revision]
+[preface,type=revision]
 == Document history
 
 Revisions to this document are to be noted in the table prior to the issue of a revised document.
 
+[%unnumbered]
 |===
 |Date |Details |Approval
 
