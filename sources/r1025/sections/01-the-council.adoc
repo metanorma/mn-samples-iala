@@ -13,7 +13,7 @@
 
 **CONSIDERING** the proposals of the IALA Aids to Navigation Requirements and Management Committee.
 
-**ADOPTS** the IALA Guideline G1184 Harmonized Waterways Datasets.
+**ADOPTS** the IALA __Guideline G1184 Harmonized Waterways Datasets__.
 
 **RECOMMENDS** that National members and other appropriate Authorities providing marine aids to navigation services comply with IALA Guideline G1184.
 
