@@ -13,13 +13,12 @@
 
 . That SOLAS regulations V/12 and V/13 recognize the establishment of vessel traffic services and aids to navigation, respectively.
 . That the evolving technological developments associated with digitalization of Marine Aids to Navigation including the expected adoption of:
-+
-  * The non-mandatory IMO Code for MASS;
-  * The mandatory IMO Code for MASS;
-  * Implementation of IHO e-Navigation Services (Phase 1); and
-  * Implementation of IHO e-Navigation Services (Phase 2).
-. The content and purpose of document The Future of Maritime Autonomous Surface Ships (MASS) – Future Scenarios Regarding the Development and Evolution of MASS, IALA, 2024.
-. The content of R1019 The Provision of Maritime Services in the Context of e-Navigation in the domain of IALA.
+** The non-mandatory IMO Code for MASS;
+** The mandatory IMO Code for MASS;
+** Implementation of IHO e-Navigation Services (Phase 1); and
+** Implementation of IHO e-Navigation Services (Phase 2).
+. The content and purpose of document __The Future of Maritime Autonomous Surface Ships (MASS) – Future Scenarios Regarding the Development and Evolution of MASS, IALA, 2024__.
+. The content of __R1019 The Provision of Maritime Services in the Context of e-Navigation in the domain of IALA__.
 
 **RECOMMENDS** that Member States, competent authorities for Marine Aids to Navigation (AtoN), as well as VTS providers and AtoN providers:
 

@@ -12,7 +12,7 @@
 :local-cache-only:
 :data-uri-image:
 :toclevels: 3
-:urn: urn:mrn:iala:pub:r1027:ed1.1
+:urn: urn:mrn:iala:pub:r{docnumber}:ed{edition}
 
 // COVER (published PDF page 1): "RECOMMENDATION" with the "(NORMATIVE)"
 // qualifier printed as the second banner line, R1027, "VDE PAYLOAD FORMAT
@@ -37,11 +37,12 @@
 
 VDE payload Format Identifiers (VPFI)
 
-[type=revision]
+[preface,type=revision]
 == Document revision
 
 Revisions to this document are to be noted in the table prior to the issue of a revised document. The latest edition of the Recommendation is the only version in force unless the Recommendation is explicitly revoked by the Council.
 
+[%unnumbered]
 |===
 |Date |Revision details |Approval
 
