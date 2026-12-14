@@ -1,9 +1,9 @@
 [%unnumbered]
 == {blank}
 
-Subject: *Outcome of the 3^rd^ session of the IALA Transition Council*
+Subject:{blank}:: *Outcome of the 3^rd^ session of the IALA Transition Council*
 
-To: IALA members
+To:{blank}:: IALA members
 
 Dear IALA member,
 
@@ -28,7 +28,7 @@ Following recommendations from the FAC, the Council approved the financial arran
 
 The Council approved :
 
-* *The* revised Committee work programme for 2023-2027;
+* The revised Committee work programme for 2023-2027;
 * the revised R0132 on Quality Management for Marine AtoN Authorities, Ed3.0;
 * the new Recommendation on Harmonized waterways datasets, Ed1.0;
 * the new Guideline on Harmonized waterways datasets, Ed1.0;
@@ -147,6 +147,5 @@ Yours sincerely,
 
 image::signature-zachariae.png[]
 
-Francis Zachariae
-
+Francis Zachariae +
 Secretary-General
