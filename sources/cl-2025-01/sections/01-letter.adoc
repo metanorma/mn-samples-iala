@@ -1,9 +1,9 @@
 [%unnumbered]
 == {blank}
 
-Subject: *NOMINATION OF CHAIRS AND VICE CHAIRS OF THE COMMITTEES AND SUBSIDIARY BODIES FOR THE WORK PERIOD 2025-2027*
+Subject:{blank}:: *NOMINATION OF CHAIRS AND VICE CHAIRS OF THE COMMITTEES AND SUBSIDIARY BODIES FOR THE WORK PERIOD 2025-2027*
 
-To: Member States
+To:{blank}:: Member States
 
 Dear Member State,
 
@@ -17,9 +17,9 @@ The following is conditional upon the General Assembly's approval of the draft G
 It is specified in the draft General Regulations Article 10.3 and 10.4 that:
 
 ____
-"10.3 Each Committee and subsidiary body shall have a Chair and Vice Chair appointed by the Council for a period of three years in between regular sessions of the General Assembly. The term for Chairs and Vice Chairs shall not exceed two consecutive periods of three years unless the Council approves the extension of the term.
+"10.3&#xa0;&#xa0;&#xa0;&#xa0;Each Committee and subsidiary body shall have a Chair and Vice Chair appointed by the Council for a period of three years in between regular sessions of the General Assembly. The term for Chairs and Vice Chairs shall not exceed two consecutive periods of three years unless the Council approves the extension of the term.
 
-10.4 Nominations for these positions may be made by Member States or the Secretary-General from amongst nationals of the Member States. When a vacancy arises, the Secretariat will inform Member States of the vacancy and seek nominations. The Secretariat will inform the Council of all nominations and the Council will appoint the Chairs and Vice Chairs."
+10.4&#xa0;&#xa0;&#xa0;&#xa0;&#xa0;Nominations for these positions may be made by Member States or the Secretary-General from amongst nationals of the Member States. When a vacancy arises, the Secretariat will inform Member States of the vacancy and seek nominations. The Secretariat will inform the Council of all nominations and the Council will appoint the Chairs and Vice Chairs."
 ____
 
 This means that the current Chairs and Vice Chairs will, in principle, step down once the draft General Regulations are approved by the General Assembly. It also implies that some of the existing Chairs and Vice Chairs is eligible for reappointment.
@@ -32,28 +32,28 @@ The present Chairs and Vice Chairs were appointed at the 78^th^ session by the A
 The Chairs and Vice Chairs of the Committees and subsidiary bodies - that can be appointed or re-appointed - are as follows:
 
 Aids to Navigation Requirements and Management (ARM): +
-Chair: Vacant +
-Vice Chair: Ms. Natasha McMahon, Canada
+[css text-indent:12.5mm]#Chair: Vacant# +
+[css text-indent:12.5mm]#Vice Chair: Ms. Natasha McMahon, Canada#
 
 Engineering and Sustainability (ENG): +
-Chair: Mr. Alwyn Williams, United Kingdom +
-Vice Chair: Mr. Michel Cousquer, France
+[css text-indent:12.5mm]#Chair: Mr. Alwyn Williams, United Kingdom# +
+[css text-indent:12.5mm]#Vice Chair: Mr. Michel Cousquer, France#
 
 Digital Technology Committee (DTEC): +
-Chair: Mr. Hideki Noguchi, Japan +
-Vice Chair: Vacant
+[css text-indent:12.5mm]#Chair: Mr. Hideki Noguchi, Japan# +
+[css text-indent:12.5mm]#Vice Chair: Vacant#
 
 Vessel Traffic Services (VTS): +
-Chair: Ms. Monica Sundklev, Sweden +
-Vice Chair: Mr. Dirk Eckhoff, Germany
+[css text-indent:12.5mm]#Chair: Ms. Monica Sundklev, Sweden# +
+[css text-indent:12.5mm]#Vice Chair: Mr. Dirk Eckhoff, Germany#
 
 Policy Advisory Panel (PAP) +
-Chair: Vacant +
-Vice Chair: Vacant
+[css text-indent:12.5mm]#Chair: Vacant# +
+[css text-indent:12.5mm]#Vice Chair: Vacant#
 
 Legal Advisory Panel: +
-Chair: Christina Schneider, Germany +
-Vice Chair: Thomas Arculus, United Kingdom
+[css text-indent:12.5mm]#Chair: Christina Schneider, Germany# +
+[css text-indent:12.5mm]#Vice Chair: Thomas Arculus, United Kingdom#
 
 [%unnumbered]
 == Appointment and procedure
@@ -64,6 +64,5 @@ Yours sincerely,
 
 image::signature-zachariae.png[]
 
-Francis Zachariae
-
+Francis Zachariae +
 Secretary-General
