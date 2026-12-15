@@ -4,8 +4,10 @@
 :docnumber: 02
 :docidentifier: GA01.02
 :language: en
-:published-date: 2025-02-18
+:published-date: 2025-03-06
+:date: adopted 2025-02-18
 :copyright-year: 2025
+:presentation-metadata-adopted-comment: Agenda items b
 :mn-document-class: iala
 :local-cache-only:
 :data-uri-image:
