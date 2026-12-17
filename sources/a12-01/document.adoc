@@ -4,7 +4,7 @@
 :docnumber: 01
 :docidentifier: A12-01
 :language: en
-:published-date: 2014-05-27
+:date: adopted 2014-05-27
 :copyright-year: 2014
 :mn-document-class: iala
 :local-cache-only:

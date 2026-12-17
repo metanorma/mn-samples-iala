@@ -4,8 +4,10 @@
 :docnumber: 12
 :docidentifier: GA01.12
 :language: en
-:published-date: 2025-02-18
+:published-date: 2025-03-06
+:date: adopted 2025-02-18
 :copyright-year: 2025
+:presentation-metadata-adopted-comment: Agenda items l
 :mn-document-class: iala
 :local-cache-only:
 :data-uri-image:
@@ -57,11 +59,7 @@ CONSIDERING the aims and objectives of the Organization;
 ADOPTS the Declaration on the International Organization for Marine Aids to Navigation, the Singapore Declaration as included to the Annex to this Resolution.
 
 [appendix]
-== Annex
-
-=== Declaration of the International Organization for Marine Aids to Navigation
-
-"SINGAPORE DECLARATION"
+== Declaration of the International Organization for Marine Aids to Navigation "SINGAPORE DECLARATION"
 
 At the first General Assembly of the International Organization for Marine Aids to Navigation (hereinafter referred to as “IALA”), held in the Republic of Singapore, from 18 to 21 February 2025;
 
