@@ -51,28 +51,29 @@
 .Resolution A13-01
 [cols="1,1"]
 |===
-^| *IALA ASSEMBLY RESOLUTION* ^| *RESOLUTION D’ASSEMBLEE de* +
-*l’AISM*
+^| IALA ASSEMBLY RESOLUTION ^| _RESOLUTION D’ASSEMBLEE de_ +
+_l’AISM_
 
-^| _Adopted by the 13th General Assembly_ +
-_of 29th May 2018_ ^| _Adoptée par la 13ème Assemblée_ +
-_générale_ +
-_du 29 mai 2018_
+^| Adopted by the 13^th^ General Assembly
+^| _Adoptée par la 13^ème^ Assemblée_ +
+_générale_
 
-| *Resolution A13-01* +
-*APPROVAL OF AMENDMENTS TO THE CONSTITUTION* | *Résolution A13-01* +
-*ADOPTION DES AMENDEMENTS AUX STATUTS*
+^| of 29^th^ May 2018 ^| _du 29 mai 2018_
 
-| *THE GENERAL ASSEMBLY* | *L’ASSEMBLEE GENERALE*
+| Resolution A13-01 | _Résolution A13-01_
 
-a| RECALLING that the IALA Constitution was last modified and approved by the General Assembly on 27th May 2014;
+| APPROVAL OF AMENDMENTS TO THE CONSTITUTION | _ADOPTION DES AMENDEMENTS AUX STATUTS_
 
-HAVING CONSIDERED the advice of the Council provided to the General Assembly;
+| *THE GENERAL ASSEMBLY* | *_L’ASSEMBLEE GENERALE_*
 
-APPROVES the IALA Constitution as amended on 29th May 2018.
-a| RAPPELANT que les Statuts de l’AISM ont été modifiés pour la dernière fois et approuvés par l’Assemblée générale le 27 mai 2014 ;
+a| *RECALLING* that the IALA Constitution was last modified and approved by the General Assembly on 27th May 2014;
 
-AYANT PRIS CONNAISSANCE de l’avis formulé par le Conseil à l’Assemblée générale ;
+*HAVING CONSIDERED* the advice of the Council provided to the General Assembly;
 
-APPROUVE les Statuts de l’AISM tels que modifiés le 29 mai 2018.
+*APPROVES* the IALA Constitution as amended on 29th May 2018.
+a| *_RAPPELANT_* _que les Statuts de l’AISM ont été modifiés pour la dernière fois et approuvés par l’Assemblée générale le 27 mai 2014 ;_
+
+*_AYANT PRIS CONNAISSANCE_* _de l’avis formulé par le Conseil à l’Assemblée générale ;_
+
+*_APPROUVE_* _les Statuts de l’AISM tels que modifiés le 29 mai 2018._
 |===
