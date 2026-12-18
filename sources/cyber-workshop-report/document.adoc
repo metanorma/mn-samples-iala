@@ -1,4 +1,4 @@
-= Report of the IALA Workshop on Cyber security
+= IALA Workshop on Cyber security
 :doctype: report
 :docnumber: report-workshop-iala-cyber-security
 :docidentifier: report-workshop-iala-cyber-security
@@ -6,6 +6,9 @@
 :published-date: 2021-11-19
 :copyright-year: 2021
 :mn-document-class: iala
+:coverpage-image: ./images/canadian_coast_guard_crest.png
+:fullname: Jaime Alvarez
+:role-description: Workshop Secretary
 :imagesdir: images
 :local-cache-only:
 :data-uri-image:
@@ -50,6 +53,12 @@
 // legible and is transcribed here as ordinary tables. The printed captions
 // are kept as table titles. Figures 1-6 are included as images extracted
 // from the published PDF.
+
+[preface,type=report-title]
+== WORKSHOP REPORT
+
+12, 15 to 19 November 2021 +
+Virtual workshop
 
 include::sections/01-executive-summary.adoc[]
 
