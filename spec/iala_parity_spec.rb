@@ -1,35 +1,63 @@
 # frozen_string_literal: true
 
+require 'digest'
+require 'fileutils'
 require 'open3'
 require 'rbconfig'
 require 'tmpdir'
 
-# Run with `rspec spec/iala_parity_spec.rb` from a Ruby environment with RSpec
-# installed. The examples run the harness in the repository's frozen bundle.
+# Run with `bundle exec rspec spec/iala_parity_spec.rb`. The examples run the
+# harness in the repository's bundle (Gemfile: metanorma-cli and rspec; the
+# repository commits no Gemfile.lock, see 8034ba0).
 # By default the corpus uses the local ladl-profiles checkout, compiles
-# presentation XML, and reads the deposited PDFs from reference-docs.
+# presentation XML from a scratch copy of each source directory (so the
+# checked-in relaton cache stays untouched), and reads the deposited PDFs
+# from reference-docs.
 # IALA_PARITY_PROFILE, IALA_PARITY_XML_DIR and IALA_PARITY_PDF_DIR override
 # those inputs. Override directories use lowercase document IDs.
 RSpec.describe 'IALA Kaleidl parity' do
   let(:root) { File.expand_path('..', __dir__) }
-
-  it 'builds the G1195 presentation model from source' do
-    Dir.mktmpdir('iala-g1195') do |output|
-      stdout, stderr, status = Open3.capture3(
-        { 'BUNDLE_GEMFILE' => File.join(root, 'Gemfile') },
-        'bundle', 'exec', 'metanorma', 'compile', '-x', 'xml,presentation',
-        '-o', output, 'sources/g1195/document.adoc', chdir: root
-      )
-      expect(status.success?).to eq(true), stdout + stderr
-      expect(File).to exist(File.join(output, 'document.presentation.xml'))
-    end
-  end
 
   def run_bundle(*args)
     Open3.capture3(
       { 'BUNDLE_GEMFILE' => File.join(root, 'Gemfile') },
       'bundle', *args, chdir: root
     )
+  end
+
+  # Compiles sources/<id> from a copy under output, so metanorma's relaton
+  # cache writes land in the scratch directory and not in the repository.
+  # It runs inside the copy because asciidoctor jails includes to the cwd.
+  def compile_presentation(id, output)
+    work = File.join(output, 'src')
+    FileUtils.cp_r(File.join(root, 'sources', id.downcase), work)
+    stdout, stderr, status = Open3.capture3(
+      { 'BUNDLE_GEMFILE' => File.join(root, 'Gemfile') },
+      'bundle', 'exec', 'metanorma', 'compile', '-x', 'xml,presentation',
+      '-o', output, 'document.adoc', chdir: work
+    )
+    expect(status.success?).to eq(true), stdout + stderr
+    File.join(output, 'document.presentation.xml')
+  end
+
+  def tree_digest(dir)
+    Dir.glob(File.join(dir, '**', '*'), File::FNM_DOTMATCH).select { |f| File.file?(f) }.sort
+       .to_h { |f| [f.delete_prefix(dir), Digest::SHA256.file(f).hexdigest] }
+  end
+
+  it 'does not track a Gemfile.lock (maintainers removed it in 8034ba0)' do
+    stdout, _stderr, status = Open3.capture3('git', 'ls-files', 'Gemfile.lock', chdir: root)
+    expect(status.success?).to eq(true)
+    expect(stdout).to be_empty
+  end
+
+  it 'builds the G1195 presentation model from source without touching the checked-in relaton cache' do
+    cache = File.join(root, 'sources', 'g1195', 'relaton')
+    before = tree_digest(cache)
+    Dir.mktmpdir('iala-g1195') do |output|
+      expect(File).to exist(compile_presentation('G1195', output))
+    end
+    expect(tree_digest(cache)).to eq(before)
   end
 
   def parity_profile(id, output)
@@ -51,12 +79,7 @@ RSpec.describe 'IALA Kaleidl parity' do
       return File.join(ENV.fetch('IALA_PARITY_XML_DIR'), "#{id.downcase}.presentation.xml")
     end
 
-    stdout, stderr, status = run_bundle(
-      'exec', 'metanorma', 'compile', '-x', 'xml,presentation',
-      '-o', output, "sources/#{id.downcase}/document.adoc"
-    )
-    expect(status.success?).to eq(true), stdout + stderr
-    File.join(output, 'document.presentation.xml')
+    compile_presentation(id, output)
   end
 
   def parity_pdf(id)
