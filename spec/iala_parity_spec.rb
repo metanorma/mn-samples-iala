@@ -85,17 +85,29 @@ RSpec.describe 'IALA Kaleidl parity' do
     expect(Gem::Version.new(document)).to be >= Gem::Version.new('0.5.19')
   end
 
+  # Gaps that also show on main with the same released gems. RSpec fails a
+  # pending example as soon as it passes, so the upstream fix will show here.
+  pending_gaps = {
+    'G1199' => 'REFERENCES label lost on the released stack (metanorma-document 0.5.52 / ' \
+               'kaleidl 0.1.23): since metanorma-document 0.5.31 the Labeller leaves a ' \
+               'top-level references section without normative="true" unnumbered; ' \
+               'waits for the metanorma/metanorma-document card that restores IALA numbering'
+  }
+
   {
     'G1195' => [41, 41],
     'G1199' => [32, 32],
-    # A rerun scored 18/27 with metanorma-document 0.5.27 and these inputs:
+    # A rerun scored 26/27 with metanorma-document 0.5.52, kaleidl 0.1.23
+    # (metanorma-cli 1.19.7, metanorma-iho 1.4.21) and these inputs:
     # ladl-profiles e1008d4d562acb30c8949877a37c4e2cb421e3be
-    # mn-samples-iala 0909f86a8c56c211c3128c648ba2829e38900697
-    'G1201' => [18, 27],
+    # mn-samples-iala cfecdc58f0c3162f922521ebafedf95f0cae5e97 (sources as on main)
+    # The one miss is PDF 10 "REFERENCES", the same Labeller gap as G1199.
+    'G1201' => [26, 27],
     'S1040' => [8, 8],
     'S1050' => [8, 8]
   }.each do |id, (matched, total)|
     it "matches #{matched} of #{total} deposited headings in #{id}" do
+      pending(pending_gaps[id]) if pending_gaps.key?(id)
       Dir.mktmpdir("iala-#{id.downcase}") do |output|
         stdout, stderr, status = run_bundle(
           'exec', RbConfig.ruby, 'bin/iala_parity',
