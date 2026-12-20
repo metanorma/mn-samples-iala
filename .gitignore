@@ -20,3 +20,7 @@ sources/*/document.presentation.xml
 sources/*/document.html
 sources/*/document.doc
 sources/*/document.rxl
+
+# the repository commits no Gemfile.lock (8034ba0); metanorma abort scratch
+/Gemfile.lock
+/document.xml.abort
