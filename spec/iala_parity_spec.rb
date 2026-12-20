@@ -51,13 +51,21 @@ RSpec.describe 'IALA Kaleidl parity' do
     expect(stdout).to be_empty
   end
 
-  it 'builds the G1195 presentation model from source without touching the checked-in relaton cache' do
+  it 'tracks no metanorma abort artifacts' do
+    stdout, _stderr, status = Open3.capture3('git', 'ls-files', '*.abort', chdir: root)
+    expect(status.success?).to eq(true)
+    expect(stdout).to be_empty
+  end
+
+  it 'builds the G1195 presentation model from source without writing into the repository' do
     cache = File.join(root, 'sources', 'g1195', 'relaton')
     before = tree_digest(cache)
+    root_entries = Dir.children(root).sort
     Dir.mktmpdir('iala-g1195') do |output|
       expect(File).to exist(compile_presentation('G1195', output))
     end
     expect(tree_digest(cache)).to eq(before)
+    expect(Dir.children(root).sort - root_entries).to be_empty
   end
 
   def parity_profile(id, output)
