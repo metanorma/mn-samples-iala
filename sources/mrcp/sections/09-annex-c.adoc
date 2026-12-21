@@ -17,9 +17,10 @@ The following terrestrial technologies are currently in the process of either be
 
 In addition to these commercial service technologies, there are various technologies which may offer potential solutions under the banner of ‘license exempt’ or ‘low-power’ technologies such as Wi-Fi, Bluetooth, ZigBee and UWB.  The range of such services, however, is exceptionally limited (normally to 100 meters or much less) and the frequencies employed are globally allocated for the purpose (e.g. the 2.4 GHz ISMfootnote:[Industrial, Scientific and Medical.  These bands are used by devices such as industrial heaters and driers and domestic equipment such as microwave ovens.] band) such that there is no need for a specific consideration of the impact on spectrum of their usage in a maritime environment.
 
-Table 8 details, for each of the commercial technologies, the frequency band(s) in which they ‘prefer’ to operate, i.e. those for which there are known services, as well as the general range of frequencies over which they are specified to operate.
+<<table8>> details, for each of the commercial technologies, the frequency band(s) in which they ‘prefer’ to operate, i.e. those for which there are known services, as well as the general range of frequencies over which they are specified to operate.
 
-.Table 8 - Summary of Spectrum Requirements of New Commercial Data Links
+[[table8]]
+.Summary of Spectrum Requirements of New Commercial Data Links
 [cols="1,2,2",options="header"]
 |===
 ^|Technology |^Frequency Range |^Notes
@@ -112,11 +113,12 @@ From the above, the bands of particular interest, and where there are most likel
 * 2500 to 2690 MHz (‘3G expansion’ band);
 * 3400 to 3600 MHz
 
-Table 9 shows, based on the latest version of the ITU Radio Regulations, the allocations in those bands (including any footnotes), highlighting the position of maritime services in those bands.
+<<table9>> shows, based on the latest version of the ITU Radio Regulations, the allocations in those bands (including any footnotes), highlighting the position of maritime services in those bands.
 
 // Table 9 spans printed PDF pages 48-53. Rows printed across a page break
 // are merged into a single row here.
-.Table 9 - Summary of Maritime Radio Spectrum
+[[table9]]
+.Summary of Maritime Radio Spectrum
 [cols="1,2,2,2,1",options="header"]
 |===
 ^|Frequency (MHz) |^Region 1 Allocation |^Region 2 Allocation |^Region 3 Allocation |^Status of Maritime Use
@@ -597,6 +599,6 @@ a| Secondary in Region 1
 None of the footnotes relating to the use of these bands specifically preclude any use for maritime services.
 With the exception of the band 3400 – 3600 MHz, the mobile service (which includes, unless explicitly stated, the maritime mobile service) has a primary allocation meaning that the use of these bands for maritime applications will pose no regulatory issues at the ITU.  In the band 3400 – 3600 MHz, many of the footnotes relate to the upgrading of the mobile service from secondary to primary status, however it is known that in some parts of the world (especially in high rainfall areas such as around the equator) this band is still heavily used for satellite downlinks and as such its development for mobile services is likely to remain constrained.
 
-=== Conclusions
+*Conclusions*
 
 There does not appear to be any necessity to expend significant effort on the standardization or regulation of these mobile communication technologies to make them suitable for the maritime community.

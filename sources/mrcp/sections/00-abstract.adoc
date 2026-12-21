@@ -1,0 +1,19 @@
+[.preface]
+== Abstract
+
+The International Association of Marine Aids to Navigation and Lighthouse Authorities (IALA) exists to:
+
+* harmonise standards for aids to navigation systems worldwide;
+
+* facilitate the safe and efficient movement of shipping, and;
+
+* enhance the protection of the maritime environment.
+
+This Maritime Radio Communications Plan (MRCP) has been developed by IALA to assist in the
+selection of radio communication systems required to support e-Navigation and GMDSS. The current
+status of radio communication in the maritime mobile bands is discussed and forms the basis of
+projections for future developments needed to support e-navigation, GMDSS and the development of
+Maritime Autonomous Systems (Surface).
+
+The MRCP provides guidance to IALA members regarding potential future developments, which will
+enable members to identify areas requiring resource allocation and research activity.

@@ -37,7 +37,8 @@ SG5 has the following WP’s:
 For maritime GMDSS and e-Navigation applications any necessary revision to, or creation of, technical characteristics will take place in one of two WP’s – SG4 WP4C and SG5 WP5B.
 
 // Table 10 spans printed PDF pages 55-63 (landscape).
-.Table 10 - ITU Recommendations and Reports for Maritime Radio Applications
+[[table10]]
+.ITU Recommendations and Reports for Maritime Radio Applications
 [cols=",,,,,",options="header"]
 |===
 2+^|Application 2+^|Current characteristics ^|Amendments ^|Mechanism

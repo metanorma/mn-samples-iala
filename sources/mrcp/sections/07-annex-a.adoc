@@ -5,7 +5,8 @@
 // (Distress and safety communication within GMDSS / Maritime safety
 // information promulgation / Safety of navigation / General communication /
 // Future development) span the full table width in the printed table.
-.Table 6 - System Description Table
+[[table6]]
+.System Description Table
 |===
 ^|System |^Band ^|Frequency Channel ^|Bandwidth Data rate |^Status |^Life Span |^Ownership |^Mode |^Service |^Purposes |^Notes
 

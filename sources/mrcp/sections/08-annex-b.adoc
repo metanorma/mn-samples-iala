@@ -7,7 +7,8 @@ The table below sets out the various current maritime frequency allocations as a
 // page break (the frequency cell carrying over) are merged into a single
 // row here. Printed irregularities ("MOBILE=SATELLITE", "MOBILE-SATELITE",
 // "aeronauticalmobile", "1616 – 1610.6 MHz") are kept verbatim.
-.Table 7 - Maritime Frequency Allocations
+[[table7]]
+.Maritime Frequency Allocations
 [cols="1,2,2,2,1",options="header"]
 |===
 ^|Frequency |^Region 1 Allocation |^Region 2 Allocation |^Region 3 Allocation |^Status of Maritime Use
