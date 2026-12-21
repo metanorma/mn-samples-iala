@@ -15,24 +15,25 @@ Consequential to WRC-15, the ITU standard for VDES, Recommendation ITU-R M.2092-
 
 The system concept, including VDES functions and frequency usage are illustrated pictorially in (full system).
 
-.Figure 1- VDES functions and frequency use – full system
+[[fig1_2]]
+.VDES functions and frequency use – full system
 image::figure-1-vdes-functions.png["VDES functions and frequency use – full system"]
 
-=== E1 VHF Data Exchange System channel usage (Radio Regulations Appendix 18)
+=== VHF Data Exchange System channel usage (Radio Regulations Appendix 18)
 
-==== E1.1 VHF data exchange system: data exchange between terrestrial stations
+==== VHF data exchange system: data exchange between terrestrial stations
 
 - AIS 1 (channel 2087) and AIS 2 (channel 2088) are AIS channels, in accordance with Recommendation ITU-R M.1371
 - ASM 1 (channel 2027) and ASM 2 (channel 2028) are the channels used for application specific messages (ASM)
 - VDE1-A lower legs (channels 1024, 1084, 1025, 1085) are ship-to-shore VDE
 - VDE1-B upper legs (channels 2024, 2084, 2025, 2085) are shore-to-ship and ship-to-ship VDE.
 
-==== E1.2 VHF data exchange system: data exchange between satellites and terrestrial stations
+==== VHF data exchange system: data exchange between satellites and terrestrial stations
 
 - AIS 1 (channel 2087) and AIS 2 (channel 2088) are terrestrial AIS channels that are also used as uplinks for receiving AIS messages by satellite
 - Long Range AIS using channel 75 and channel 76 are specified channels to be used as uplinks for receiving AIS messages by satellite. SAT Up1 (channel 2027) and SAT Up 2 (channel 2028) are used for receiving ASM by satellite
 
-=== E2 AIS for e-Navigation
+=== AIS for e-Navigation
 
 AIS is a proven technology suitable for playing a significant role in data communications for e-Navigation.  However:
 
@@ -43,7 +44,7 @@ AIS is a proven technology suitable for playing a significant role in data commu
 
 This document proposes a vision for technology to efficiently handle new applications as well as low volume data communications for e-Navigation.
 
-=== E3 AIS Today
+=== AIS Today
 
 AIS is technically defined by Recommendation ITU-R M.1371, mandatory for SOLAS vessels and for other vessels on a regional basis, and used voluntarily;
 
@@ -51,11 +52,11 @@ AIS has proved to be a powerful tool for various applications in the field of na
 
 Radio Regulations Appendix 15 (WRC-07) defines the frequencies used for GMDSS, and this includes the frequencies AIS1 and AIS 2 used by AIS-SART stations.
 
-=== E4 Increasing Use of AIS
+=== Increasing Use of AIS
 
 The use of AIS is increasing rapidly, threatening to degrade the performance or to overload the current AIS frequencies AIS 1 and AIS 2.
 
-==== E4.1 Number of ships
+==== Number of ships
 
 Full implementation of SOLAS requirement for AIS is completed. Increased use of mandatory AIS on non-SOLAS vessels is evident:
 
@@ -79,17 +80,17 @@ Class-B increasing use:
 . Class-B (CSTDMA) visibility will eventually be reduced due to polite behaviour;
 . Class-B (SOTDMA) has been introduced.
 
-==== E4.2 AIS Base Stations
+==== AIS Base Stations
 
 Coastal and inland AIS infrastructure continues to grow.  This growth is driven by safety, security and environmental protection considerations.  The use of AIS data gathered over time is now integrated into many analysis systems both for trend analysis and to determine possible anomalous vessel behaviours.
 
 In addition, within Europe, EU Directive 59 requires that all EU member countries maintain coastal AIS coverage.
 
-==== E4.3 Airborne AIS
+==== Airborne AIS
 
 More SAR aircraft are being fitted with AIS stations.
 
-==== E4.4 AIS AtoN, Real or Virtual, and AtoN Monitoring
+==== AIS AtoN, Real or Virtual, and AtoN Monitoring
 
 AIS AtoN – real and virtual – are being used or approved by competent authorities.
 
@@ -97,24 +98,24 @@ A separate message for AtoN monitoring (often Message 6) is being used in most c
 
 In addition, AIS AtoN stations are being deployed by commercial organizations to mark offshore platforms, wind farms, etc.
 
-==== E4.5 AIS-SART
+==== AIS-SART
 
 IMO carriage option for the AIS-SART started in January 2010.  AIS-SART broadcasts eight times per minute on AIS 1 and AIS 2. :
 
-==== E4.6 SAR Related Equipment Using AIS-SART Technology
+==== SAR Related Equipment Using AIS-SART Technology
 
 Several kinds of AIS-MOB using AIS-SART technology have been deployed on the market and this device is identified to use unique IDs as defined in Recommendation ITU-R M.585-6.
 
 EPIRB-AIS, AIS-MOB and Diver device using AIS-SART technology are being introduced on the market.  IMO NAV58 considered the issue relating to these devices and decided that diver locating devices should not operate on the frequencies AIS 1 and AIS 2 for routine diver locating.  It was further considered that the frequencies AIS 1 and AIS 2 should only be used when a diver was in a non-routine situation, that in these cases the device was similar to a MOB device and, therefore, the parameter and appropriate message for MOB should apply.
 
-==== E4.7 Application-Specific Messages
+==== Application-Specific Messages
 
 Application specific messages are being used more on AIS1 and 2; this leads to future developments under a combined application.
 
 WRC-15 agreed that VHF channels (duplex) 27 and 28 are to be split into two simplex channels from 1 January 2019.
 The channels 2027 and 2028 have been designated as ASM 1 and ASM 2, and are to be used for application specific messages (ASM) as described in the most recent version of Recommendation ITU-R M.2092.
 
-===== E4.7.1 International
+===== International
 
 IMO SN/Circ.289 provides guidance on the use of international application specific messages. This circular retains  most of the  international application-specific  messages that were developed  for trial and  the addition of  new messages were created such as;
 
@@ -122,27 +123,27 @@ IMO SN/Circ.289 provides guidance on the use of international application specif
 . a new meteorological-hydrographic message with a dynamic length of 2 to 5 slots;
 . an area message for navigational warnings.
 
-===== E4.7.2 Regional
+===== Regional
 
 There is extensive use of safety-related ASM regionally, including the use of AMSs for the monitoring of Aids to Navigation (AtoN).  In addition, there are uses of ASM within certain waterways such as the St. Lawrence Seaway and the River Thames.
 
 IALA maintains a registry of these regional application specific messages.
 
-===== E4.7.3 Mandatory Application Specific Messaging in Certain Regions
+===== Mandatory Application Specific Messaging in Certain Regions
 
 Additional application specific messages are being used for inland AIS in Europe.  These include the development of dedicated ship stations, which have been type approved.
 
-==== E4.8 AIS Messages (23, 24, 25, 26 and 27)
+==== AIS Messages (23, 24, 25, 26 and 27)
 
 Messages 23, 24, 25, 26 and 27 were added in recent editions of Recommendation ITU R M.1371;
 
 Additional frequencies were approved at WRC12 for receiving Message 27 by Satellites (Channels 75 and 76).
 
-==== E4.9 GNSS Differential Corrections
+==== GNSS Differential Corrections
 
 Use of Message 17 for GNSS correction data dissemination is increasing.  Message 17 is already being broadcast in the Gulf of Finland and Tokyo Bay.  Germany, the Netherlands and England are planning the introduction of message 17.
 
-==== E4.10 FATDMA Usage
+==== FATDMA Usage
 
 Competent authorities are increasingly using FATDMA slot allocations for various uses:
 
@@ -156,9 +157,9 @@ Competent authorities are increasingly using FATDMA slot allocations for various
 
 There is an indication that the VHF Data Link will become more crowded and competent authorities resort to FATDMA reservations to ensure that their services are protected.
 
-=== E5 Additional Future Use of AIS / VDES
+=== Additional Future Use of AIS / VDES
 
-==== E5.1 Increased Use of AIS Shore to Ship Data Transmissions
+==== Increased Use of AIS Shore to Ship Data Transmissions
 
 In a future e-Navigation scenario, the transmission of data from shore-to-ship is expected to increase significantly with  the advent  of mandatory  ECDIS, which  provides a  graphical display  of information.   There could be opportunities for transmission of this data by AIS or by VDE, as part of VDES.
 
@@ -178,7 +179,7 @@ It is anticipated that some of the present voice communications between shore an
 . ship reporting;
 . routing information.
 
-==== E5.2 Increased Use of Ship-to-Shore Data Transfer
+==== Increased Use of Ship-to-Shore Data Transfer
 
 - Ship reporting (by AIS or VDE):
 - Requesting data:
@@ -188,11 +189,11 @@ It is anticipated that some of the present voice communications between shore an
 . docking data;
 . routing information.
 
-==== E5.3 Increased Use of Ship-to-Ship Data Transmissions
+==== Increased Use of Ship-to-Ship Data Transmissions
 
 - Reduced use of voice communications in favour of data messages.
 
-==== E5.4 Base Stations
+==== Base Stations
 
 - There will be more fixed stations, some of these being private;
 - Development of limited base stations will be driven by:
@@ -203,7 +204,7 @@ It is anticipated that some of the present voice communications between shore an
 . canals;
 . offshore commercial facilities.
 
-==== E5.5 Repeater Stations
+==== Repeater Stations
 
 - Repeaters will be used to extend coverage of shore AIS base station networks, ship-ship AIS communications, and AIS AtoN range:
 
@@ -213,7 +214,7 @@ It is anticipated that some of the present voice communications between shore an
 
 VDE may assist with mitigating the impact on the VDL.
 
-==== E5.6 Future Messaging
+==== Future Messaging
 
 - Will be required as the suite of Recommendation ITU-R M.1371 messages increases:
 
@@ -227,23 +228,23 @@ VDE may assist with mitigating the impact on the VDL.
 . reduction of “tailored messages” to “essentially needed messages”;
 . new flexibility for applications.
 
-==== E5.7 Satellite Detection of AIS
+==== Satellite Detection of AIS
 
 - Satellite detection of AIS messages is now an accepted capability.
 - Separate frequencies for satellite detection of AIS were requested from within Appendix 18 because the tuning range of the shipborne AIS Class A is limited to these frequencies. Report ITU-R M.2084 indicated that the interference environment resulting from the existing services in those bands must be taken into account in determining the feasibility of accommodating satellite AIS, due to the large satellite antenna footprint that overlaps both land and sea. Separate operating frequencies in addition to AIS 1 and AIS 2 are needed that are not subject to terrestrial use.
 - Appendix 18 contains only 4 frequencies (channels 16, 70, 75 and 76) that are exclusively dedicated to maritime use (channels 75 and 76 have been approved to be shared with this service).  This proposal meets the intent of footnote n) to Appendix 18 for interference mitigation.
 - Based on the above situation, WRC-12 approved the use of channels 75 and 76 for this purpose (long range AIS) and assigned these channels to the maritime mobile satellite service.
 
-==== E5.8 Future GMDSS Platform
+==== Future GMDSS Platform
 
 - IMO modified the performance standard for the 406 MHz EPIRB to include use of AIS. This suggests the use of AIS, when combined with another technology, may be useful as a GMDSS locating / homing device.
 - IMO has recognized AIS-SART as part of GMDSS.  The potential for additional use of AIS and VDE as a SAR tool is being considered as part of GMDSS modernization review being carried out by the IMO.
 
-==== E5.9 PLB (Personal Locating Beacon)
+==== PLB (Personal Locating Beacon)
 
 - There are initiatives to develop a PLB / MOB / Diver applications based on the AIS-SART technology.  These may be considered as part of the development of AMRDs.
 
-==== E5.10 Use of AIS for PNT (Position, Navigation and Timing) and Ranging
+==== Use of AIS for PNT (Position, Navigation and Timing) and Ranging
 
 - Improved time transfer capabilities shore to ship by using high precision time bases has been proposed.
 - The e-Navigation Committee envisages a “Ranging” mode for AIS and trials were undertaken in Northern Europe as part of ACCSEAS project
@@ -252,27 +253,27 @@ VDE may assist with mitigating the impact on the VDL.
 . where the timing of AIS messages are used for position determination;
 . by ship and shore.
 
-==== E5.11 Coordinated Channel Management for Future e-Navigation VHF Digital Data Communications
+==== Coordinated Channel Management for Future e-Navigation VHF Digital Data Communications
 
 - Channel management should be relocated to other channels such as 28B (2028) and 27B (2027) protecting distress and safety messaging on channel 70 and avoiding interference from other services.
 - Designation of additional AIS frequencies may enhance the coordination of regional channel management.
 - Using TDMA protocol to coordinate the usage of the VHF data link will enable channel management for other e-Navigation data services as well as AIS.
 - Any additional protocols on Channel 70 are required to co-exist and not interfere with current DSC requirements and operation.
 
-=== E6 Strategy for Future AIS and VDE
+=== Strategy for Future AIS and VDE
 
-==== E6.1 General Thoughts
+==== General Thoughts
 
 - AIS is a proven maritime data system, with ships equipped and shore infrastructure established, the full potential of AIS is yet to be achieved.
 - AIS is the quickest path for handling the increasing low volume data exchange needs described above. Therefore, in order to meet the data communications needs set out above, IALA envisages that the present AIS system will need to be supplemented with VDE.
 
-==== E6.2  “VHF Data Exchange” (VDE) Plan
+==== “VHF Data Exchange” (VDE) Plan
 
 Six VHF data channels 24, 84, 25, 85, 26, and 86, plus channels 27 and 28 (which have been identified globally for “data communications” and “possible testing of future AIS applications”), have been agreed for an international scheme known as “VHF Data Exchange System” (VDES).
 
-=== E7 Description of VHF Data Communications Requirements
+=== Description of VHF Data Communications Requirements
 
-==== E7.1 Background
+==== Background
 
 Prior to WRC-12, IALA created ITU document 5B/801 “Three essential elements of e-Navigation communications”, which originated in IALA as output document e-Nav10-output-18.
 
@@ -280,7 +281,7 @@ Two of these essential elements were concerned with AIS and with VHF channels fo
 
 The objective of this document 5B/801 was to secure at WRC-12 additional AIS channels for satellite detection, and additional VHF channels to relieve the loading on AIS1 and AIS2 with the objective of optimizing the use of AIS1 and AIS2 for their original purpose. The result of WRC-12 was in accordance with these objectives.
 
-==== E7.2 VHF Data Communications
+==== VHF Data Communications
 
 VHF data communications will provide robust high-speed/large volume data exchange between ships and between ship and shore. The AIS system is not capable of handling, nor is intended for, this high-speed/large volume data exchange.
 
@@ -290,12 +291,13 @@ These may be used as discrete data communications channels, or a number may be c
 
 * From 1 January 2019, the channels 24, 84, 25 and 85 may be merged in order to form a unique duplex channel with a bandwidth of 100 kHz in order to operate the VDES terrestrial component described in the most recent version of Recommendation ITU R M.2092.
 
-All VHF data communication channels are illustrated in the Figure 2.
+All VHF data communication channels are illustrated in the <<fig2>>.
 
-.Figure 2 – VHF Data Communications Channel
+[[fig2]]
+.VHF Data Communications Channel
 image::figure-2-vhf-data-communications-channel.png["VHF Data Communications Channel"]
 
-==== E7.3 AIS and VDE Channel Plan
+==== AIS and VDE Channel Plan
 
 - Safety of Navigation purposes
 
@@ -310,14 +312,16 @@ image::figure-2-vhf-data-communications-channel.png["VHF Data Communications Cha
 
 - Data communication purposes.
 
-In considering the future AIS system for terrestrial (non-satellite) low volume data communication purposes, an additional two frequencies will be needed.  These frequencies have already been selected within the Appendix 18.  These are shown in Table 10.
+In considering the future AIS system for terrestrial (non-satellite) low volume data communication purposes, an additional two frequencies will be needed.  These frequencies have already been selected within the Appendix 18.  These are shown in <<table10>>.
 
 Also, the Appendix 18 covers 156-162.025 MHz; however the current channeling arrangements only apply to limited parts of the band.  As shown in the figure below, the  blue bands (sharing basis) and red bands (maritime exclusive) are channelized. The yellow bands (sharing basis) are not channelized.  The yellow bands are available for maritime mobile as well as terrestrial services and candidate frequencies may be selected on a sharing basis.
 
-.Figure 3 - Appendix 18 to the ITU Radio Regulations
+[[fig3]]
+.Appendix 18 to the ITU Radio Regulations
 image::figure-3-appendix-18-itu-radio-regulations.png["Appendix 18 to the ITU Radio Regulations"]
 
-.Table 11 - VHF Data Exchange System (VDES)
+[[table11]]
+.VHF Data Exchange System (VDES)
 [cols="1,2,2,2,2"]
 |===
 .2+^|
@@ -377,7 +381,7 @@ a| * Detection of vessels by coastal states beyond range of coastal AIS base sta
 
 ‘VDES provides a summary of the technical assignment of various VHF channels for communication including protocol and types of messages to meet the functionality required by user needs.
 
-==== E7.4 VDE, ASM and their Relationship with AIS
+==== VDE, ASM and their Relationship with AIS
 
 To summarize the VDE plan and its relationship with AIS:
 
@@ -400,13 +404,13 @@ To summarize the VDE plan and its relationship with AIS:
 ** the simplex channels 75 and 76 will be used for satellite detection of AIS using AIS Message 27, long range AIS broadcast message.
 --
 
-==== E7.5 Legacy Strategy
+==== Legacy Strategy
 
 - Future advances in AIS will require updates to legacy systems.
 - Legacy AIS functionality will be maintained.
 - AIS channel management, using Channel 70, already available internationally, should be maintained until it is replaced by another internationally agreed method of channel management.
 
-==== E7.6 Benefits of Future AIS / VDE for the Users
+==== Benefits of Future AIS / VDE for the Users
 
 - Dedicated frequencies will provide for greater safety and integrity of data link, providing better protection for the transfer of safety related messages.
 - Use of AIS for maritime information dissemination will mean that NAVTEX / NAVDAT could be supplemented and enhanced by VDE

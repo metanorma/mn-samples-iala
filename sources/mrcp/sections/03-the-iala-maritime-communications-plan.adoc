@@ -15,7 +15,12 @@ When establishing the communication requirements under e-Navigation it is essent
 // Printed as "Figure 1 / Overview of maritime communication applications by
 // type": a three-panel text layout, not a graphic. Encoded as a table; the
 // printed caption is kept in the table title below.
-.Figure 1 - Overview of maritime communication applications by type
+// .Figure 1 - Overview of maritime communication applications by type
+
+[[fig1]]
+[figure]
+.Overview of maritime communication applications by type
+====
 [cols="1,1,1",options="header"]
 |===
 ^|Safety ^|Operational ^|Commercial
@@ -49,8 +54,9 @@ a| * Voyage orders
 * Passenger Internet access
 * Crew training
 |===
+====
 
-Figure 1 shows some example applications broken down between the categories of essential communication application to ensure safety, important communication application for efficient operations and possible commercial communication applications.
+<<fig1>> shows some example applications broken down between the categories of essential communication application to ensure safety, important communication application for efficient operations and possible commercial communication applications.
 
 === General Overview of Existing Communication System Technologies
 
@@ -110,7 +116,7 @@ Voice communication using the maritime VHF band (156.025-162.025 MHz) is prevale
 
 DSC is a technique using digital codes which enables a radio station to establish contact with, and transfer information to,another station or group of stations, for distress or general communications using channel 70 (156.525 MHz).  DSC is an element of the GMDSS, and is used for distress alerting; urgency and safety calling within ship-to-ship;  ship-to-shore  and shore-to-ship  prior to initiating distress, urgency and safety communications.  Additionally, DSC may be used for AIS channel management in specific geographic areas.  DSC distress alerts, which consist of a preformatted distress message, are used to initiate emergency communications with ships and rescue coordination centres.
 
- DSC can also be used to call individual stations, groups of stations, or "all stations" in radio range.  Each DSC-equipped ship, shore station and group is assigned a unique 9-digit Maritime Mobile Service Identity (MMSI) as defined in the Recommendation ITU-R M.585.
+DSC can also be used to call individual stations, groups of stations, or "all stations" in radio range.  Each DSC-equipped ship, shore station and group is assigned a unique 9-digit Maritime Mobile Service Identity (MMSI) as defined in the Recommendation ITU-R M.585.
 
 ===== Voice Communication
 
@@ -130,7 +136,7 @@ AIS is a TDMA-based data exchange system used by ships and shore authorities.  T
 . as a means for littoral States to obtain information about a ship and its cargo; and
 . as a VTS tool, i.e. ship-to-shore (traffic management).
 
- AIS provides a means for ships to electronically exchange ship data including identification, position, course, and speed with other nearby ships and shore stations.  This information can be displayed on a screen display.  AIS is intended to assist the vessel's watch keeping officers and allow maritime authorities to track and monitor vessel movements.  AIS uses VHF Channels AIS 1 (161.975 MHz) and AIS 2 (162.025 MHz) or regional channels in defined geographical areas. Additionally, AIS has the capability for data exchange by application specific messages for navigation and safety related purposes.   The VHF Data link (VDL) loading should be considered when using application specific messages.
+AIS provides a means for ships to electronically exchange ship data including identification, position, course, and speed with other nearby ships and shore stations.  This information can be displayed on a screen display.  AIS is intended to assist the vessel's watch keeping officers and allow maritime authorities to track and monitor vessel movements.  AIS uses VHF Channels AIS 1 (161.975 MHz) and AIS 2 (162.025 MHz) or regional channels in defined geographical areas. Additionally, AIS has the capability for data exchange by application specific messages for navigation and safety related purposes.   The VHF Data link (VDL) loading should be considered when using application specific messages.
 
 ====== Automatic Identification System Aids to Navigation (AIS AtoN)
 
@@ -184,7 +190,7 @@ Satellite communications in the UHF band is commonly deployed on vessels to fulf
 
 Satellite communication links are capable of supporting analogue and digital voice, broadband connectivity, e-mail, SMS, crew calling, telex, facsimile, remote monitoring, tracking (position reporting), chart and weather updates and Inmarsat FleetNET services.
 
- Satellite systems are commercially provided services, which may have global or regional coverage.  These systems may be geostationary or non-geostationary.
+Satellite systems are commercially provided services, which may have global or regional coverage.  These systems may be geostationary or non-geostationary.
 
 Inmarsatfootnote:[Inmarsat B, C and Fleet 77 are elements of GMDSS], a geostationary satellite system, is an element of GMDSS for distress alerting, urgency and safety calling.  Other Geostationary systems include Thuraya.  Non-geostationary satellite systems include Iridium, Globalstar, and Orbcomm.
 
@@ -328,7 +334,8 @@ The suggested most likely candidates for voice and data communications, for e-Na
 
 // Tables 1 and 2 (printed landscape). Cells shaded yellow in the printed
 // tables (the "possible preferred technology") are set in bold here.
-.Table 1 - Geographical Classification of e-Navigation Data and Voice Communication Techniques Ship-Shore
+[[table1]]
+.Geographical Classification of e-Navigation Data and Voice Communication Techniques Ship-Shore
 |===
 |e-NAV Area definitions |GMDSS Sea Area (approx) |Broadband phone line or cable. (When ship at berth) |Wi-Fi |WiMax |Mobile phone technology |AIS |VDE |Digital VHF voice and data |Data by modulated RADAR |Geostationary Satellite |Commercial MEO/LEO satellite comms |MF & HF (including Navtex / MSI) |DGPS beacon data broadcast service |Current MF & HF NBDP |HF digital data service |MF/HF digital data service for MSI (incl NAVDAT)
 
@@ -343,13 +350,15 @@ The suggested most likely candidates for voice and data communications, for e-Na
 
 Legend:-
 
+[%unnumbered]
 |===
 |Existing technology |E
 |Future: Not existing or not widely used |F
 |Possible preferred technology (Existing, Future) |*E* *F*
 |===
 
-.Table 2 - Geographical Classification of e-Navigation Data and Voice Communication Techniques Ship-Ship
+[[table2]]
+.Geographical Classification of e-Navigation Data and Voice Communication Techniques Ship-Ship
 |===
 |e-NAV Area definitions |GMDSS Sea Area (approx) |Broadband phone line or cable. (When ship at berth) |Wi-Fi |WiMax |Mobile phone technology |AIS |VDE |Digital VHF voice and data |Data by modulated RADAR |Geostationary Satellite |Commercial MEO/LEO satellite comms |MF & HF (including Navtex / MSI) |DGPS beacon data broadcast service |Current MF & HF NBDP |HF digital data service |MF/HF digital data service for MSI (incl NAVDAT)
 
@@ -366,13 +375,15 @@ Technologies for data transfer ship <-> ship, listed generally in order of geogr
 
 Legend:-
 
+[%unnumbered]
 |===
 |Existing technology |E
 |Future: Not existing or not widely used |F
 |Possible preferred technology (Existing, Future) |*E* *F*
 |===
 
-.Table 3 - Comparison of Communications Technologies
+[[table3]]
+.Comparison of Communications Technologies
 |===
 2+^|Communication Technology 2+^|Data rate 2+^|Infrastructure 2+^|Coverage 2+^|Transmission 2+^|Maritime / public
 
@@ -454,7 +465,7 @@ Legend:-
 
 === Vision: Automated Selection Process of Available Communication Technologies
 
-Table 1 and Table 2 identify distinct communication technologies but do not consider the optimization that could be achieved through a system that automatically selects the most appropriate technology for the area of operation and the type of data to be exchanged.
+<<table1>> and <<table2>> identify distinct communication technologies but do not consider the optimization that could be achieved through a system that automatically selects the most appropriate technology for the area of operation and the type of data to be exchanged.
 
 Some existing marine communication technologies, such as AIS, automatically carry out data communications without any need for the ship’s crew to intervene in the communications process.  In the specific case of AIS, while the crew sets certain voyage parameters at the start of each voyage, and can change the navigational status at any time, the communications process is automatic.)  Other existing marine communications technologies, such as VHF voice communications, require the ship’s crew to adjust the communications apparatus. In the case of VHF voice this involves deciding on and selecting the appropriate communications channel.
 
@@ -480,9 +491,10 @@ While supporting the IMO’s systematic approach, IALA should also be active in 
 
 ==== Current GMDSS System Components
 
-The GMDSS functions are classified into alerting (distress/urgency/safety); communications (distress/urgency/safety), locating in SAR, homing on location in SAR; on scene communications; promulgation of maritime safety information (MSI); and general communications.  There are 4 sea areas identified in GMDSS – Sea Area A1; Sea Area A2; Sea Area A3 and Sea Area A4.  To achieve the functions of GMDSS, the equipment listed in Table 4 - Current GMDSS System Components is used according to the GMDSS sea areas.
+The GMDSS functions are classified into alerting (distress/urgency/safety); communications (distress/urgency/safety), locating in SAR, homing on location in SAR; on scene communications; promulgation of maritime safety information (MSI); and general communications.  There are 4 sea areas identified in GMDSS – Sea Area A1; Sea Area A2; Sea Area A3 and Sea Area A4.  To achieve the functions of GMDSS, the equipment listed in <<table4>> - Current GMDSS System Components is used according to the GMDSS sea areas.
 
-.Table 4 - Current GMDSS System Components
+[[table4]]
+.Current GMDSS System Components
 |===
 ^|Sea area ^|Distress/Urgency Safety Alerting ^|Distress/urgency Safety Comms ^|Locating ^|Homing ^|On scene Comms ^|MSI Promulgation ^|General Comms
 
@@ -570,9 +582,10 @@ The VHF Data Exchange System (VDES) may also be a candidate for promulgation of 
 
 The MF/HF data communications and VHF Data Exchange System (VDES) may be candidates for general communications in addition to the existing radiotelephone and satellite communications.
 
-The above ideas are summarized in Table 5
+The above ideas are summarized in <<table5>>
 
-.Table 5 - Potential System Components for Modernisation of GMDSS
+[[table5]]
+.Potential System Components for Modernisation of GMDSS
 |===
 ^|Sea area ^|Distress/Urgency Safety Alerting ^|Distress/urgency Safety Comms ^|Locating/Homing ^|On scene Comms ^|MSI Promulgation ^|General Comms
 
@@ -616,6 +629,7 @@ a| VHF R/T, Data +
 MF/HF R/T, Data
 |===
 
+[%unnumbered]
 |===
 |*1
 |using terrestrial and satellite messages
