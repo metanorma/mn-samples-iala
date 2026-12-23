@@ -17,10 +17,11 @@
 :local-cache-only:
 :data-uri-image:
 :toclevels: 3
+:presentation-metadata-service: IALA Technical Service
 // The printed cover URN reads "urn.mrn.iala:pub:g1128anxd:ed1.6", i.e. the
 // three top segments are dot-separated in the deposited source (source typo);
 // the canonical MRN colon form is encoded.
-:urn: urn:mrn:iala:pub:g1128anxd:ed1.6
+:urn: urn:mrn:iala:pub:g1128anxd:ed{edition}
 
 // SOURCE: deposited as
 // g1128-annex-d-service-design-template-for-secom-service.docx (Word 2007+,
