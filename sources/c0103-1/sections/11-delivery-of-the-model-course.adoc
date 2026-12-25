@@ -29,7 +29,7 @@ Depending on the student intake, the recommended hours may need to be adjusted a
 
 To assist in the development of lesson plans, five levels of competence are used in the model courses for VTS personnel. Levels 1 to 4 are used in the model course for the training of VTS Operators. High level learning objectives are provided within the model course. Verb taxonomies have been provided to assist with the creation of detailed learning objectives (Table 2 refers).
 
-IALA Guideline G1103 – Train the trainer assists instructors with the preparation and development of training courses and is aimed at courses delivered an accredited training organization.
+IALA Guideline _G1103 – Train the trainer_ assists instructors with the preparation and development of training courses and is aimed at courses delivered an accredited training organization.
 
 .Competence Level Taxonomy for VTS Training
 |===
@@ -144,7 +144,7 @@ The training materials prepared (e.g., course notes, course presentations and re
 
 Where remote learning delivery is proposed, training organizations should consider the necessary adjustments that may be required.
 
-IALA Guideline G1014 – Accreditation of VTS training organizations and approval to deliver IALA model courses provides further detail on remote learning.
+IALA Guideline _G1014 – Accreditation of VTS training organizations and approval_ to deliver IALA model courses provides further detail on remote learning.
 
 ==== Training course references
 
@@ -153,15 +153,13 @@ Course development and delivery should take into consideration the following ref
 * United Nations Convention on the Law of the Sea (UNCLOS)
 * International Regulations for Preventing Collisions at Sea, 1972 (COLREGS)
 * International Conventions for the Safety of Life at Sea (SOLAS):
-+
-  * SOLAS Chapter V, Regulation 12 - Vessel traffic services
-  * SOLAS, Chapter V, Regulation 7 - Search and Rescue Services
-  * SOLAS Chapter V, Regulation 11 – Aids to Navigation
+** SOLAS Chapter V, Regulation 12 - Vessel traffic services
+** SOLAS, Chapter V, Regulation 7 - Search and Rescue Services
+** SOLAS Chapter V, Regulation 11 – Aids to Navigation
 * IMO/ICAO Publication - International Aeronautical and Maritime Search and Rescue (IAMSAR) manual, three volumes:
-+
-  * Vol 1 – Organization and management (IMO 960)
-  * Vol 2 – Mission co-ordination (IMO 961)
-  * Vol 3 – Mobile facilities (IMO 962)
+** Vol 1 – Organization and management (IMO 960)
+** Vol 2 – Mission co-ordination (IMO 961)
+** Vol 3 – Mobile facilities (IMO 962)
 * IMO GMDSS Manual
 * IMO Resolution A.1158(32), Guidelines for Vessel Traffic Services
 * IALA Vessel Traffic Services Manual
@@ -172,11 +170,10 @@ Course development and delivery should take into consideration the following ref
 * IALA G1141 Operational Procedures for Delivering VTS
 * IALA G1156 Recruitment, Training and Certification of VTS Personnel
 * IALA Model Courses on VTS:
-+
-  * C0103-3 (VTS On-the-job Training (OJT))
-  * C0103-2 (VTS Supervisor Training)
-  * C0103-4 (VTS OJT Instructor Training)
-  * C0103-5 (VTS Recurrent, Refresher and Adaptation Training)
+** C0103-3 (VTS On-the-job Training (OJT))
+** C0103-2 (VTS Supervisor Training)
+** C0103-4 (VTS OJT Instructor Training)
+** C0103-5 (VTS Recurrent, Refresher and Adaptation Training)
 * IALA International Dictionary of Marine Aids to Navigation
 * National, regional, and local legislation and regulations on VTS, ports, harbours, pilotage and
 * Allied services
