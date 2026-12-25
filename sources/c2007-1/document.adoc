@@ -18,8 +18,8 @@
 :imagesdir: images
 :local-cache-only:
 :data-uri-image:
-:toclevels: 3
-:urn: urn:mrn:iala:pub:c2007-1:ed3.0
+:toclevels: 4
+:urn: urn:mrn:iala:pub:c{docnumber}:ed{edition}
 
 // SOURCE:
 // reference-docs/model-courses/Model-Course-C2007-1-L2-Module-7.12-Racons-Ed.3.0..pdf
@@ -85,6 +85,7 @@
 
 Revisions to this IALA Document are to be noted in the table prior to the issue of a revised document.
 
+[%unnumbered]
 |===
 |Date |Page / Section Revised |Requirement for Revision
 
