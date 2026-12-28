@@ -38,8 +38,8 @@ are as follows:
 
 == Usage
 
-The IALA flavor ships through the `metanorma-taste` gem; this repository
-locks the toolchain it builds with in `Gemfile.lock`. Clone this
+The IALA flavor ships in the `metanorma-iala` gem (a direct Metanorma
+flavor; the metanorma-taste `iala` taste is retired). Clone this
 repository, then:
 
 [source,sh]
